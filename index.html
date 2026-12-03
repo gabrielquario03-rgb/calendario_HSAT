@@ -38,6 +38,8 @@ h1{margin:0;font-size:30px;font-weight:300;letter-spacing:-.02em;line-height:1.1
 .main{flex:1;padding:8px 20px 110px}
 .chip{height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:var(--card);font-size:13px;white-space:nowrap}
 .day{font-size:12px;color:var(--mut);padding:18px 0 6px;display:flex;justify-content:space-between}
+.row.done .tt{text-decoration:line-through;opacity:.55}
+.alarm{display:block;width:100%;text-align:left;background:#E01E1E;color:#fff;border:0;padding:14px 16px;margin:0 0 12px;font-size:15px;line-height:1.35}.alarm b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.9;margin-bottom:2px}
 .row{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line);width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0}
 .t{width:58px;flex:none;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
 .row .tt{font-size:15px;line-height:1.3}
@@ -209,11 +211,11 @@ function icsFor(i) {
   return 'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//HSAT//Promemoria//IT\r\n' + out.join('\r\n') + '\r\nEND:VCALENDAR\r\n';
 }
 function rowHTML(e) {
-  const i = e.item, done = isDone(i.id);
+  const i = e.item, done = isDone(i.id) || isDoneTask(i);
   const t = e.time || 'giornata';
   const title = e.kind === 'prep' ? `Prepara: ${esc(i.title)}` : esc(i.title);
   const extra = e.kind === 'prep' ? `<span class="tag">si pubblica ${esc(dayLabel(i.date).split(' ').slice(1).join(' '))}</span>` : '';
-  return `<button class="row${done && e.kind === 'pub' ? ' done' : ''}" data-open="${i.id}"><span class="t">${t}</span><span><span class="tt">${title}</span><span class="meta">${pill(i.fmt)}${platTag(i.plat)}<span>${esc(i.roles.join(' · '))}</span>${extra}${e.kind === 'pub' ? slotTag(i) : ''}${done && e.kind === 'pub' ? '<span class="tag">fatto</span>' : ''}</span></span></button>`;
+  return `<button class="row${done && e.kind === 'pub' ? ' done' : ''}" data-open="${i.id}"><span class="t">${t}</span><span><span class="tt">${title}</span><span class="meta">${pill(i.fmt)}${platTag(i.plat)}<span>${esc(i.roles.join(' · '))}</span>${extra}${e.kind === 'pub' ? slotTag(i) : ''}${done && e.kind === 'pub' && !isDoneTask(i) ? '<span class="tag">fatto</span>' : ''}</span></span></button>`;
 }
 
 function header(right) {
@@ -280,6 +282,38 @@ function viewProg() {
   const ok = all || done;
   return `<div class="gate${ok ? ' ok' : ''}"><div class="in"><div style="display:flex;justify-content:space-between;font-size:13px;opacity:.85"><span>${esc(i.fmt)}${i.plat ? ' · ' + (i.plat === 'IG+TT' ? 'IG + TT' : 'IG') : ''}</span><span>${i.date ? esc(dayLabel(i.date)) + (i.time ? ', ' + i.time : '') : ''}</span></div><h1 style="margin-top:6px">${done ? 'DONE. Grazie!' : ok ? 'Pronto: segnalo come fatto' : 'È ora di programmarlo'}</h1><p style="margin:8px 0 0;font-size:17px">${esc(i.title)}</p><div class="bar"><i style="width:${done ? 100 : Math.round(keys.filter(k => S.pchk[k]).length / keys.length * 100)}%"></i></div>${rows}</div><div class="gfoot"><div><button class="cta" data-act="${done ? 'progClose' : 'progDone'}" ${ok ? '' : 'aria-disabled="true"'}>${done ? 'Torna all’app' : ok ? 'Fatto: programmato' : 'Spunta tutto per segnarlo fatto'}</button><div style="text-align:center;padding-top:10px"><button data-act="progClose" style="background:none;border:0;font-size:13px;opacity:.85;min-height:44px">${done ? '' : 'Più tardi'}</button></div></div></div></div>`;
 }
+const VAPID = 'BKftYWmmooNG8z2b6zXhWL96MaYkHpoMQfvEYmmSIKeJsF8iXR3yfZHCi_xQ0Oby7Awmp8eDK3sAtHxZjipzmNI';
+function deadline(i) { if (!i.date) return null; return new Date(i.date + 'T' + (i.time || '20:00') + ':00'); }
+function dueSoon() {
+  const now = Date.now();
+  return items.filter(i => isMine(i) && !isDoneTask(i) && i.fmt !== 'Uscita' && deadline(i)).filter(i => { const d = deadline(i).getTime(); return d - now <= 15 * 60000 && now - d <= 3 * 3600000; }).sort((a, b) => deadline(a) - deadline(b));
+}
+function alarmBanner() {
+  return dueSoon().map(i => { const m = Math.round((deadline(i) - Date.now()) / 60000); return `<button class="alarm" data-prog="${esc(i.id)}"><b>${m > 0 ? 'Tra ' + m + ' min' : 'In ritardo'}</b>Programma ${esc(i.title)} · tocca qui</button>`; }).join('');
+}
+function pushNote() {
+  if (!FB || !me2 || fbState !== 'ok') return '';
+  if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
+    if (isIOS && !standalone()) return '<div class="note"><b>Notifiche:</b> su iPhone arrivano solo se apri l’app dalla schermata Home. Condividi → Aggiungi alla schermata Home, poi riapri da lì.</div>';
+    return '';
+  }
+  if (typeof Notification !== 'undefined' && Notification.permission === 'denied') return '<div class="note"><b>Notifiche bloccate.</b> Riattivale dalle impostazioni del telefono per questa app.</div>';
+  if (store.pushOn === me2.uid && Notification.permission === 'granted') return '';
+  return '<div class="note"><b>Attiva le notifiche</b> per ricevere l’avviso 15 minuti prima di ogni tuo post. <button class="chip" data-act="pushOn">Attiva</button></div>';
+}
+async function enablePush() {
+  try {
+    const perm = await Notification.requestPermission();
+    if (perm !== 'granted') { alertBox('Notifiche non attivate.'); render(); return; }
+    const reg = await navigator.serviceWorker.ready;
+    const raw = atob(VAPID.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - VAPID.length % 4) % 4));
+    const key = Uint8Array.from(raw, c => c.charCodeAt(0));
+    const sub = (await reg.pushManager.getSubscription()) || (await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: key}));
+    const j = sub.toJSON(); let h = 0; for (const c of j.endpoint) h = (h * 31 + c.charCodeAt(0)) | 0;
+    await fb.F.setDoc(fb.F.doc(fb.db, 'push', me2.uid), {email: (me2.email || '').toLowerCase(), subs: {['s' + (h >>> 0)]: {endpoint: j.endpoint, keys: j.keys}}}, {merge: true});
+    store.pushOn = me2.uid; save(); alertBox('Notifiche attive su questo telefono.'); render();
+  } catch (e) { alertBox('Non riesco ad attivare le notifiche: ' + (e.message || e)); }
+}
 function statusNote() {
   if (fbState === 'off') return '<p class="status">Database non ancora collegato: per ora le scelte restano su questo telefono.</p>';
   if (!me2) return '<div class="note"><b>Entra con Google</b> per vedere e prendere i compiti del gruppo. <button class="chip" data-act="loginScreen">Entra</button></div>';
@@ -328,7 +362,7 @@ function viewFare() {
   const card = next ? `<button class="prep" data-open="${next.item.id}"><span class="k">${next.date === today ? 'Da preparare oggi' : 'Prossima preparazione · ' + esc(dayLabel(next.date))}</span><span style="display:block;font-size:20px;font-weight:300;margin:4px 0 8px">${esc(next.item.title)}</span><span class="meta" style="margin:0">${pill(next.item.fmt)}${platTag(next.item.plat)}<span>si pubblica ${esc(dayLabel(next.item.date))}${next.item.time ? ', ' + next.item.time : ''}</span></span></button>` : '';
   const minel = items.filter(i => isMine(i) && !isDoneTask(i));
   const myBlock = `<div class="day"><span>I miei compiti</span><button class="chip" data-act="toTasks">Scegli compiti</button></div>` + (minel.length ? minel.map(i => `<button class="row" data-open="${i.id}"><span class="t">${i.time || (i.date ? 'giornata' : 'idea')}</span><span><span class="tt">${esc(i.title)}</span><span class="meta">${pill(i.fmt)}${platTag(i.plat)}<span>${i.date ? esc(dayLabel(i.date)) : 'quando volete'}</span>${slotTag(i)}</span></span></button>`).join('') : '<p class="empty" style="padding:8px 0">Non hai ancora preso compiti.</p>');
-  return `<h1>Cosa c’è da fare</h1>${statusNote()}${myBlock}${card}<div class="legend">${Object.keys(FMT).map(f => `<span><span class="dot" style="background:${FMT[f]}${f === 'Uscita' ? ';box-shadow:inset 0 0 0 1px #9AA6B2' : ''}"></span>${f}</span>`).join('')}<span><span class="plat">IG · TT</span>&nbsp;anche su TikTok</span></div>${out || '<p class="empty">Nessun compito per i ruoli scelti.</p>'}<div style="padding-top:16px"><button class="chip" data-act="past">${S.past ? 'Nascondi i giorni passati' : 'Mostra i giorni passati'}</button></div>${syncNote()}`;
+  return `<h1>Cosa c’è da fare</h1>${alarmBanner()}${statusNote()}${pushNote()}${myBlock}${card}<div class="legend">${Object.keys(FMT).map(f => `<span><span class="dot" style="background:${FMT[f]}${f === 'Uscita' ? ';box-shadow:inset 0 0 0 1px #9AA6B2' : ''}"></span>${f}</span>`).join('')}<span><span class="plat">IG · TT</span>&nbsp;anche su TikTok</span></div>${out || '<p class="empty">Nessun compito per i ruoli scelti.</p>'}<div style="padding-top:16px"><button class="chip" data-act="past">${S.past ? 'Nascondi i giorni passati' : 'Mostra i giorni passati'}</button></div>${syncNote()}`;
 }
 
 function viewCal() {
@@ -465,6 +499,7 @@ document.addEventListener('click', ev => {
   if (a === 'splash') { S.screen = (FB && !me2 && !store.skipLogin) ? 'login' : S.after; render(); window.scrollTo(0, 0); return; }
   if (a === 'login') { doLogin(); return; }
   if (a === 'loginScreen') { store.skipLogin = false; save(); S.loginReturn = S.screen; S.screen = 'login'; render(); return; }
+  if (a === 'pushOn') { enablePush(); return; }
   if (a === 'privacy') { S.tab = 'privacy'; render(); window.scrollTo(0, 0); return; }
   if (a === 'logout') { if (fb) fb.A.signOut(fb.auth); S.tab = 'fare'; render(); return; }
   if (a === 'leaveAll') { leaveAll(); return; }
@@ -526,6 +561,7 @@ async function toggleClaim(id) {
     });
   } catch (e) { S.toast = e.message || 'Non riesco a salvare.'; alertBox(S.toast); }
 }
+setInterval(() => { if (S.screen === 'app' && S.tab === 'fare' && !S.sheet && items.some(i => isMine(i) && !isDoneTask(i))) { S.keepScroll = true; render(); } }, 60000);
 function alertBox(msg) { const d = document.createElement('div'); d.textContent = msg; d.style.cssText = 'position:fixed;left:16px;right:16px;bottom:90px;background:#151A21;color:#F1F3F4;padding:14px 16px;font-size:14px;z-index:9;max-width:448px;margin:0 auto'; document.body.appendChild(d); setTimeout(() => d.remove(), 3500); }
 async function doLogin() {
   if (!fb) { S.loginErr = 'Connessione al database non riuscita. Riprova tra poco.'; render(); return; }

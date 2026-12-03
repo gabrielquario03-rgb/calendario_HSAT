@@ -48,6 +48,11 @@ service cloud.firestore {
       allow update: if isAdmin() || (isMember() && (claimChange() || doneChange()));
     }
 
+    // Indirizzi per le notifiche: ognuno vede e cambia solo i propri.
+    match /push/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+
     // Tutto il resto è chiuso.
     match /{document=**} {
       allow read, write: if false;

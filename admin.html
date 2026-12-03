@@ -145,7 +145,7 @@ async function act(a, el) {
       const d = readForm();
       if (!d.title) return say('Scrivi un titolo.', true);
       if (!d.roles.length) return say('Scegli almeno un ruolo.', true);
-      if (S.edit && S.edit.id) { await F.updateDoc(F.doc(db, 'tasks', S.edit.id), d); S.edit = null; return say('Modifiche salvate.'); }
+      if (S.edit && S.edit.id) { await F.updateDoc(F.doc(db, 'tasks', S.edit.id), Object.assign(d, {notified15: false})); S.edit = null; return say('Modifiche salvate.'); }
       await F.addDoc(F.collection(db, 'tasks'), Object.assign(d, {claimedBy: [], claimNames: {}, createdAt: F.serverTimestamp()}));
       S.edit = null; return say('Compito aggiunto.');
     }
@@ -210,7 +210,7 @@ document.addEventListener('click', ev => {
   if (ds.filter) { S.filter = ds.filter; render(); return; }
   if (ds.edit) { S.edit = S.tasks.find(x => x.id === ds.edit) || null; S.msg = ''; render(); window.scrollTo(0, 0); return; }
   if (ds.del) { const x = S.tasks.find(y => y.id === ds.del); if (x && confirmIn(t, 'Eliminare?')) F.deleteDoc(F.doc(db, 'tasks', ds.del)).catch(e => say('Errore: ' + e.code, true)); return; }
-  if (ds.reset) { if (confirmIn(t, 'Azzerare?')) F.updateDoc(F.doc(db, 'tasks', ds.reset), {claimedBy: [], claimNames: {}, status: F.deleteField(), doneBy: F.deleteField(), doneAt: F.deleteField()}).catch(e => say('Errore: ' + e.code, true)); return; }
+  if (ds.reset) { if (confirmIn(t, 'Azzerare?')) F.updateDoc(F.doc(db, 'tasks', ds.reset), {claimedBy: [], claimNames: {}, notified15: false, status: F.deleteField(), doneBy: F.deleteField(), doneAt: F.deleteField()}).catch(e => say('Errore: ' + e.code, true)); return; }
   if (ds.delm) { if (confirmIn(t, 'Togliere?')) F.deleteDoc(F.doc(db, 'members', ds.delm)).catch(e => say('Errore: ' + e.code, true)); return; }
   if (ds.act) act(ds.act, t);
 });
