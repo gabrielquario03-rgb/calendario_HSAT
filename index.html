@@ -395,7 +395,7 @@ function viewCal() {
     const cls = [iso === today ? 'today' : '', iso === sel ? 'sel' : '', iso < today ? 'past' : ''].join(' ');
     cells += `<button class="${cls}" data-day="${iso}" aria-label="${dayLabel(iso)}, ${f.length} formati">${d}<span class="ds">${f.map(x => `<i style="background:${FMT[x]}${x === 'Uscita' ? ';box-shadow:inset 0 0 0 1px #9AA6B2' : ''}"></i>`).join('')}</span></button>`;
   }
-  const n = items.filter(i => mine(i) && i.date.startsWith('2026-12') && i.fmt !== 'Uscita').length;
+  const n = items.filter(i => mine(i) && i.date && i.date.startsWith('2026-12') && i.fmt !== 'Uscita').length;
   const dayList = entries.filter(e => e.date === sel && mine(e.item)).map(rowHTML).join('');
   return `<h1>Dicembre</h1><p class="sub">${n} contenuti per i tuoi ruoli</p><div class="cal">${['L','M','M','G','V','S','D'].map(x => `<span class="h">${x}</span>`).join('')}${cells}</div><div class="legend">${Object.keys(FMT).map(f => `<span><span class="dot" style="background:${FMT[f]}${f === 'Uscita' ? ';box-shadow:inset 0 0 0 1px #9AA6B2' : ''}"></span>${f}</span>`).join('')}</div><div class="day"><span>${esc(dayLabel(sel))}</span></div>${dayList || '<p class="empty">Niente in programma.</p>'}`;
 }

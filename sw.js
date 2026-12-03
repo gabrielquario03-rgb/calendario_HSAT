@@ -1,6 +1,6 @@
 // HSAT Promemoria: funziona anche offline.
 // Cambia VERSION a ogni aggiornamento del sito, così i telefoni scaricano la versione nuova.
-const VERSION = 'hsat-v15';
+const VERSION = 'hsat-v16';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-180.png'];
 
 self.addEventListener('install', e => {
