@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d06u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata\, giorno 1
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d06u\n\nRuolo: Riprese\, Com
@@ -48,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d06u-prep@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Prepara · Sciata\, giorno 1
 DESCRIPTION:Si pubblica domenica 6 dicembre\nRuolo: Riprese\, Community\n\n
  Cosa fare:\n- Storie dal vivo: viaggio\, prime piste\, pranzo in baita\, a
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d07u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata + Super G con Ernia
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d07u\n\nRuolo: Riprese\, Com
@@ -88,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d08u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata\, giorno 3
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d08u\n\nRuolo: Riprese\, Com
@@ -107,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d09u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata\, giorno 4
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d09u\n\nRuolo: Riprese\, Com
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d23-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Reel · Auguri in fila
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d23\n\nRuolo: Riprese\, Mont
@@ -148,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d23-prep@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Prepara · Auguri in fila
 DESCRIPTION:Si pubblica mercoledì 23 dicembre\, 19:30\nRuolo: Riprese\, Mo
  ntaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Girare entro il 21: ogn
@@ -165,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d26u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 1
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d26u\n\nRuolo: Riprese\, Com
@@ -183,7 +183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d26u-prep@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Prepara · Sciata di fine anno\, giorno 1
 DESCRIPTION:Si pubblica sabato 26 dicembre\nRuolo: Riprese\, Community\n\nC
  osa fare:\n- Storie dal vivo\n- Regola 3 a 1\n\nApp: https://gabrielquario
@@ -199,7 +199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d27u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 2
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d27u\n\nRuolo: Riprese\, Com
@@ -217,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d28u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 3
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d28u\n\nRuolo: Riprese\, Com
@@ -235,7 +235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d29u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 4
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d29u\n\nRuolo: Riprese\, Com
@@ -253,7 +253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d30u-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 5
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d30u\n\nRuolo: Riprese\, Com
@@ -271,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d31-pub@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Uscita · Capodanno: il nostro evento
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d31\n\nRuolo: Riprese\, Comm
@@ -295,7 +295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d31-prep@hsat
-DTSTAMP:20261203T224914Z
+DTSTAMP:20261203T225028Z
 SUMMARY:Prepara · Capodanno: il nostro evento
 DESCRIPTION:Si pubblica giovedì 31 dicembre\, 22:00\nRuolo: Riprese\, Comm
  unity\n\nCosa fare:\n- Storie dal vivo: countdown e mezzanotte\n- Il drink
