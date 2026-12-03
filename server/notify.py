@@ -10,7 +10,6 @@ ROME = ZoneInfo('Europe/Rome')
 BASE = 'https://gabrielquario03-rgb.github.io/calendario_HSAT/'
 ADMIN = 'heets.alcoltime@gmail.com'
 BEFORE = timedelta(minutes=15)
-LATE = timedelta(hours=1)  # GitHub a volte parte in ritardo: entro un'ora dalla scadenza si avvisa lo stesso
 
 
 def deadline(t):
@@ -26,7 +25,7 @@ def due(tasks, now):
     out = []
     for t in tasks:
         dl = deadline(t)
-        if dl and t.get('status') != 'done' and not t.get('notified15') and dl - BEFORE <= now <= dl + LATE:
+        if dl and t.get('status') != 'done' and not t.get('notified15') and dl - BEFORE <= now < dl  # scaduto: niente più avvisi, finisce in "Compiti in ritardo":
             out.append(t)
     return out
 

@@ -26,7 +26,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d06u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata\, giorno 1
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d06u\n\nRuolo: Riprese\, Com
@@ -48,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d06u-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Sciata\, giorno 1
 DESCRIPTION:Si pubblica domenica 6 dicembre\nRuolo: Riprese\, Community\n\n
  Cosa fare:\n- Storie dal vivo: viaggio\, prime piste\, pranzo in baita\, a
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d07u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata + Super G con Ernia
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d07u\n\nRuolo: Riprese\, Com
@@ -88,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d08u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata\, giorno 3
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d08u\n\nRuolo: Riprese\, Com
@@ -107,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d09u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata\, giorno 4
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d09u\n\nRuolo: Riprese\, Com
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d09-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Domani si parte: il lancio
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d09\n\nRuolo: Community\nDov
@@ -148,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d10a-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Lancio: “Quello che vedi è solo la punta”
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d10a\n\nRuolo: Montaggio\, C
@@ -174,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d10a-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Lancio: “Quello che vedi è solo la punta”
 DESCRIPTION:Si pubblica giovedì 10 dicembre\, 19:30\nRuolo: Montaggio\, Co
  mmunity\nDove: Instagram e TikTok\n\nCosa fare:\n- Il logo emerge\, poi i 
@@ -193,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d10b-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Sondaggio “Sci o snowboard?”
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d10b\n\nRuolo: Community\nDo
@@ -217,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d11-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Carosello · La notte dopo: le 10 foto
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d11\n\nRuolo: Montaggio\nDov
@@ -241,7 +241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d11-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · La notte dopo: le 10 foto
 DESCRIPTION:Si pubblica venerdì 11 dicembre\, 12:30\nRuolo: Montaggio\nDov
  e: Instagram\n\nCosa fare:\n- Le 10 foto migliori\, almeno 4 di montagna o
@@ -259,7 +259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d11s-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Repost dei tag del 6-9
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d11s\n\nRuolo: Community\nDo
@@ -282,7 +282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d12-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Storie veloci
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d12\n\nRuolo: Community\nDov
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d13-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · 4 giorni sulla neve in 40 secondi
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d13\n\nRuolo: Montaggio\nDov
@@ -328,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d13-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · 4 giorni sulla neve in 40 secondi
 DESCRIPTION:Si pubblica domenica 13 dicembre\, 20:30\nRuolo: Montaggio\nDov
  e: Instagram e TikTok\n\nCosa fare:\n- Un secondo per ogni momento dal 6 a
@@ -345,7 +345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d14-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Annuncio Capodanno
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d14\n\nRuolo: Montaggio\nDov
@@ -368,7 +368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d14-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Annuncio Capodanno
 DESCRIPTION:Si pubblica lunedì 14 dicembre\, 19:30\nRuolo: Montaggio\nDove
  : Instagram e TikTok\n\nCosa fare:\n- Animazione del logo in giallo\n- Tes
@@ -385,7 +385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d15-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Storie veloci
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d15\n\nRuolo: Community\nDov
@@ -407,7 +407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d16-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Carosello · Capodanno + sciate 26-30
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d16\n\nRuolo: Montaggio\nDov
@@ -430,7 +430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d16-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Capodanno + sciate 26-30
 DESCRIPTION:Si pubblica mercoledì 16 dicembre\, 12:30\nRuolo: Montaggio\nD
  ove: Instagram\n\nCosa fare:\n- Slide del 31: posto\, orari\, prezzo\, isc
@@ -447,7 +447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d17-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Punta dell’iceberg: Capodanno
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d17\n\nRuolo: Community\nDov
@@ -471,7 +471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d17r-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Ernia al Super G
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d17r\n\nRuolo: Montaggio\nDo
@@ -495,7 +495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d17r-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Ernia al Super G
 DESCRIPTION:Si pubblica giovedì 17 dicembre\, 20:30\nRuolo: Montaggio\nDov
  e: Instagram e TikTok\n\nCosa fare:\n- Clip del gruppo sotto il palco del 
@@ -513,7 +513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d18-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Storie veloci
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d18\n\nRuolo: Community\nDov
@@ -535,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d19-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Storie veloci
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d19\n\nRuolo: Community\nDov
@@ -557,7 +557,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d20-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Trend: tipi di persone in pista
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d20\n\nRuolo: Montaggio\nDov
@@ -581,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d20-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Trend: tipi di persone in pista
 DESCRIPTION:Si pubblica domenica 20 dicembre\, 20:30\nRuolo: Montaggio\nDov
  e: Instagram e TikTok\n\nCosa fare:\n- Clip girate il 6-9\n- Ognuno interp
@@ -598,7 +598,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d21-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Le frasi che senti solo in seggiovia
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d21\n\nRuolo: Montaggio\nDov
@@ -622,7 +622,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d21-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Le frasi che senti solo in seggiovia
 DESCRIPTION:Si pubblica lunedì 21 dicembre\, 19:30\nRuolo: Montaggio\nDove
  : Instagram e TikTok\n\nCosa fare:\n- Clip girate in seggiovia il 6-9\n- U
@@ -639,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d22-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Storie veloci
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d22\n\nRuolo: Community\nDov
@@ -661,7 +661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d23-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Auguri in fila
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d23\n\nRuolo: Riprese\, Mont
@@ -684,7 +684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d23-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Auguri in fila
 DESCRIPTION:Si pubblica mercoledì 23 dicembre\, 19:30\nRuolo: Riprese\, Mo
  ntaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Girare entro il 21: ogn
@@ -701,7 +701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d24-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Auguri
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d24\n\nRuolo: Community\nDov
@@ -723,7 +723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d25-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Storie · Storie veloci
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d25\n\nRuolo: Community\nDov
@@ -745,7 +745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d26u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 1
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d26u\n\nRuolo: Riprese\, Com
@@ -763,7 +763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d26u-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Sciata di fine anno\, giorno 1
 DESCRIPTION:Si pubblica sabato 26 dicembre\nRuolo: Riprese\, Community\n\nC
  osa fare:\n- Storie dal vivo\n- Regola 3 a 1\n\nApp: https://gabrielquario
@@ -779,7 +779,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d27u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 2
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d27u\n\nRuolo: Riprese\, Com
@@ -797,7 +797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d27r-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Après del weekend
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d27r\n\nRuolo: Montaggio\nDo
@@ -820,7 +820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d27r-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Après del weekend
 DESCRIPTION:Si pubblica domenica 27 dicembre\, 21:00\nRuolo: Montaggio\nDov
  e: Instagram e TikTok\n\nCosa fare:\n- Balli in scarponi\, inquadratura fi
@@ -837,7 +837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d28u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 3
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d28u\n\nRuolo: Riprese\, Com
@@ -855,7 +855,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d29u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 4
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d29u\n\nRuolo: Riprese\, Com
@@ -873,7 +873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d29r-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Sotto la superficie: prepariamo Capodanno
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d29r\n\nRuolo: Montaggio\nDo
@@ -897,7 +897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d29r-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Sotto la superficie: prepariamo Capodanno
 DESCRIPTION:Si pubblica martedì 29 dicembre\, 19:30\nRuolo: Montaggio\nDov
  e: Instagram e TikTok\n\nCosa fare:\n- Allestimento\, prove luci\, pallonc
@@ -914,7 +914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d30u-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 5
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d30u\n\nRuolo: Riprese\, Com
@@ -932,7 +932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d30c-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Carosello · Capodanno: ultimi posti e info pratiche
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d30c\n\nRuolo: Montaggio\nDo
@@ -955,7 +955,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d30c-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Capodanno: ultimi posti e info pratiche
 DESCRIPTION:Si pubblica mercoledì 30 dicembre\, 12:30\nRuolo: Montaggio\nD
  ove: Instagram\n\nCosa fare:\n- Orari e indirizzo\n- Cosa portare\, come a
@@ -971,7 +971,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d31-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Uscita · Capodanno: il nostro evento
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-d31\n\nRuolo: Riprese\, Comm
@@ -995,7 +995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d31-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Capodanno: il nostro evento
 DESCRIPTION:Si pubblica giovedì 31 dicembre\, 22:00\nRuolo: Riprese\, Comm
  unity\n\nCosa fare:\n- Storie dal vivo: countdown e mezzanotte\n- Il drink
@@ -1013,7 +1013,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:j01-pub@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Reel · Come andiamo vs come torniamo
 DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
  io03-rgb.github.io/calendario_HSAT/#programma-j01\n\nRuolo: Montaggio\nDov
@@ -1036,7 +1036,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:j01-prep@hsat
-DTSTAMP:20261203T224108Z
+DTSTAMP:20261203T224914Z
 SUMMARY:Prepara · Come andiamo vs come torniamo
 DESCRIPTION:Si pubblica venerdì 1 gennaio\, 20:00\nRuolo: Montaggio\nDove:
   Instagram e TikTok\n\nCosa fare:\n- Ironia sulla stanchezza: alba\, scarp
