@@ -26,15 +26,17 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d06u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata\, giorno 1
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo: vi
- aggio\, prime piste\, pranzo in baita\, après (niente feed fino al 10)\n-
-  Salva le storie nell’highlight Gite\n- Regola 3 a 1: tre clip di montag
- na o gruppo per una di festa\n- Gira per il lancio: arrivo\, prima discesa
- \, gruppo\, frasi in seggiovia\, tipi di persone in pista\n\nApp: https://
- gabrielquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d06u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo: viaggio\, prime piste\, pranzo in
+  baita\, après (niente feed fino al 10)\n- Salva le storie nell’highlig
+ ht Gite\n- Regola 3 a 1: tre clip di montagna o gruppo per una di festa\n-
+  Gira per il lancio: arrivo\, prima discesa\, gruppo\, frasi in seggiovia\
+ , tipi di persone in pista\n\nApp: https://gabrielquario03-rgb.github.io/c
+ alendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d06u
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -46,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d06u-prep@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Prepara · Sciata\, giorno 1
 DESCRIPTION:Si pubblica domenica 6 dicembre\nRuolo: Riprese\, Community\n\n
  Cosa fare:\n- Storie dal vivo: viaggio\, prime piste\, pranzo in baita\, a
@@ -66,13 +68,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d07u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata + Super G con Ernia
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo sul
- le piste\n- Après del Super G: il gruppo sotto il palco\, gira per il ree
- l del 17\n- Tag a Super G ed Ernia nelle storie\n\nApp: https://gabrielqua
- rio03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d07u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo sulle piste\n- Après del Super G:
+  il gruppo sotto il palco\, gira per il reel del 17\n- Tag a Super G ed Er
+ nia nelle storie\n\nApp: https://gabrielquario03-rgb.github.io/calendario_
+ HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d07u
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -84,12 +88,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d08u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata\, giorno 3
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n- 
- Sondaggio: “Domani ultimo giorno: pista o après?”\n\nApp: https://gab
- rielquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d08u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo\n- Sondaggio: “Domani ultimo gio
+ rno: pista o après?”\n\nApp: https://gabrielquario03-rgb.github.io/cale
+ ndario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d08u
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 TRANSP:TRANSPARENT
@@ -101,12 +107,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d09u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata\, giorno 4
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n- 
- Clip per il recap di domenica\n\nApp: https://gabrielquario03-rgb.github.i
- o/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d09u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo\n- Clip per il recap di domenica\n
+ \nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d09u
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 TRANSP:TRANSPARENT
@@ -118,12 +125,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d09-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Domani si parte: il lancio
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Storia tease
- r: “Domani alle 19:30”\n- Avvisa il gruppo: tutti pronti a ricondivide
- re\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d09\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Storia teaser: “Domani alle 19:30”\n- Av
+ visa il gruppo: tutti pronti a ricondividere\n\nApp: https://gabrielquario
+ 03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d09
 DTSTART;TZID=Europe/Rome:20261209T200000
 DTEND;TZID=Europe/Rome:20261209T203000
 BEGIN:VALARM
@@ -131,18 +140,24 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Domani si parte: il lancio
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Domani si parte: il lancio
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d10a-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Reel · Lancio: “Quello che vedi è solo la punta”
-DESCRIPTION:Ruolo: Montaggio\, Community\nDove: Instagram e TikTok\n\nCosa 
- fare:\n- Il logo emerge\, poi i momenti migliori del 6-9 e del rullino\n- 
- Solo clip con persone e montagna\, nessuna bottiglia\n- Chiudi con “Capo
- danno: lunedì 14 vi diciamo tutto”\n- Outro di 2 secondi con il logo\n-
-  Tutto il gruppo ricondivide alle 19:30\n\nApp: https://gabrielquario03-rg
- b.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d10a\n\nRuolo: Montaggio\, C
+ ommunity\nDove: Instagram e TikTok\n\nCosa fare:\n- Il logo emerge\, poi i
+  momenti migliori del 6-9 e del rullino\n- Solo clip con persone e montagn
+ a\, nessuna bottiglia\n- Chiudi con “Capodanno: lunedì 14 vi diciamo tu
+ tto”\n- Outro di 2 secondi con il logo\n- Tutto il gruppo ricondivide al
+ le 19:30\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d10a
 DTSTART;TZID=Europe/Rome:20261210T193000
 DTEND;TZID=Europe/Rome:20261210T200000
 BEGIN:VALARM
@@ -150,10 +165,16 @@ ACTION:DISPLAY
 DESCRIPTION:Reel · Lancio: “Quello che vedi è solo la punta”
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Reel · Lancio: “Quello che vedi è 
+ solo la punta”
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d10a-prep@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Prepara · Lancio: “Quello che vedi è solo la punta”
 DESCRIPTION:Si pubblica giovedì 10 dicembre\, 19:30\nRuolo: Montaggio\, Co
  mmunity\nDove: Instagram e TikTok\n\nCosa fare:\n- Il logo emerge\, poi i 
@@ -172,12 +193,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d10b-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Sondaggio “Sci o snowboard?”
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Sondaggio ne
- lle storie\n- Ricondividi il reel di lancio\n\nApp: https://gabrielquario0
- 3-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d10b\n\nRuolo: Community\nDo
+ ve: Instagram\n\nCosa fare:\n- Sondaggio nelle storie\n- Ricondividi il re
+ el di lancio\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT
+ /
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d10b
 DTSTART;TZID=Europe/Rome:20261210T210000
 DTEND;TZID=Europe/Rome:20261210T213000
 BEGIN:VALARM
@@ -185,15 +208,23 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Sondaggio “Sci o snowboard?”
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Sondaggio “Sci o snowboard
+ ?”
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d11s-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Repost dei tag del 6-9
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Ricondividi 
- le storie in cui siete taggati\n- Salva tutto nell’highlight Gite\n\nApp
- : https://gabrielquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d11s\n\nRuolo: Community\nDo
+ ve: Instagram\n\nCosa fare:\n- Ricondividi le storie in cui siete taggati\
+ n- Salva tutto nell’highlight Gite\n\nApp: https://gabrielquario03-rgb.g
+ ithub.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d11s
 DTSTART;TZID=Europe/Rome:20261211T183000
 DTEND;TZID=Europe/Rome:20261211T190000
 BEGIN:VALARM
@@ -201,15 +232,21 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Repost dei tag del 6-9
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Repost dei tag del 6-9
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d12-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Storie veloci
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
- \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
- .github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d12\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Un sondaggio\n- Un repost\n- Una foto dal te
+ lefono\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d12
 DTSTART;TZID=Europe/Rome:20261212T183000
 DTEND;TZID=Europe/Rome:20261212T190000
 BEGIN:VALARM
@@ -217,15 +254,21 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Storie veloci
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Storie veloci
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d15-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Storie veloci
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
- \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
- .github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d15\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Un sondaggio\n- Un repost\n- Una foto dal te
+ lefono\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d15
 DTSTART;TZID=Europe/Rome:20261215T183000
 DTEND;TZID=Europe/Rome:20261215T190000
 BEGIN:VALARM
@@ -233,15 +276,22 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Storie veloci
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Storie veloci
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d17-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Punta dell’iceberg: Capodanno
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Primo indizi
- o sulla location\n- Poi un indizio al giorno\n\nApp: https://gabrielquario
- 03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d17\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Primo indizio sulla location\n- Poi un indiz
+ io al giorno\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT
+ /
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d17
 DTSTART;TZID=Europe/Rome:20261217T183000
 DTEND;TZID=Europe/Rome:20261217T190000
 BEGIN:VALARM
@@ -249,15 +299,22 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Punta dell’iceberg: Capodanno
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Punta dell’iceberg: Capoda
+ nno
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d18-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Storie veloci
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
- \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
- .github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d18\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Un sondaggio\n- Un repost\n- Una foto dal te
+ lefono\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d18
 DTSTART;TZID=Europe/Rome:20261218T183000
 DTEND;TZID=Europe/Rome:20261218T190000
 BEGIN:VALARM
@@ -265,15 +322,21 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Storie veloci
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Storie veloci
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d19-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Storie veloci
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
- \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
- .github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d19\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Un sondaggio\n- Un repost\n- Una foto dal te
+ lefono\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d19
 DTSTART;TZID=Europe/Rome:20261219T183000
 DTEND;TZID=Europe/Rome:20261219T190000
 BEGIN:VALARM
@@ -281,15 +344,21 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Storie veloci
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Storie veloci
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d22-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Storie veloci
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
- \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
- .github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d22\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Un sondaggio\n- Un repost\n- Una foto dal te
+ lefono\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d22
 DTSTART;TZID=Europe/Rome:20261222T183000
 DTEND;TZID=Europe/Rome:20261222T190000
 BEGIN:VALARM
@@ -297,15 +366,21 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Storie veloci
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Storie veloci
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d24-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Auguri
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Storia di au
- guri\, niente feed\n\nApp: https://gabrielquario03-rgb.github.io/calendari
- o_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d24\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Storia di auguri\, niente feed\n\nApp: https
+ ://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d24
 DTSTART;TZID=Europe/Rome:20261224T100000
 DTEND;TZID=Europe/Rome:20261224T103000
 BEGIN:VALARM
@@ -313,15 +388,21 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Auguri
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Auguri
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d25-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Storie · Storie veloci
-DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un repost\n-
-  Una foto dal telefono\n\nApp: https://gabrielquario03-rgb.github.io/calen
- dario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d25\n\nRuolo: Community\nDov
+ e: Instagram\n\nCosa fare:\n- Un repost\n- Una foto dal telefono\n\nApp: h
+ ttps://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d25
 DTSTART;TZID=Europe/Rome:20261225T183000
 DTEND;TZID=Europe/Rome:20261225T190000
 BEGIN:VALARM
@@ -329,15 +410,21 @@ ACTION:DISPLAY
 DESCRIPTION:Storie · Storie veloci
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Storie · Storie veloci
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d26u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 1
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n- 
- Regola 3 a 1\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT
- /
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d26u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo\n- Regola 3 a 1\n\nApp: https://ga
+ brielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d26u
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -349,7 +436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d26u-prep@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Prepara · Sciata di fine anno\, giorno 1
 DESCRIPTION:Si pubblica sabato 26 dicembre\nRuolo: Riprese\, Community\n\nC
  osa fare:\n- Storie dal vivo\n- Regola 3 a 1\n\nApp: https://gabrielquario
@@ -365,11 +452,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d27u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 2
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n\n
- App: https://gabrielquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d27u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo\n\nApp: https://gabrielquario03-rg
+ b.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d27u
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -381,12 +470,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d28u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 3
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo: 
- “mancano 3 giorni”\n\nApp: https://gabrielquario03-rgb.github.io/calen
- dario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d28u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo: “mancano 3 giorni”\n\nApp: ht
+ tps://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d28u
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 TRANSP:TRANSPARENT
@@ -398,11 +488,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d29u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 4
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n\n
- App: https://gabrielquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d29u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo\n\nApp: https://gabrielquario03-rg
+ b.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d29u
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
@@ -414,11 +506,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d30u-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Sciata di fine anno\, giorno 5
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n\n
- App: https://gabrielquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d30u\n\nRuolo: Riprese\, Com
+ munity\n\nCosa fare:\n- Storie dal vivo\n\nApp: https://gabrielquario03-rg
+ b.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d30u
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
@@ -430,13 +524,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d31-pub@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Uscita · Capodanno: il nostro evento
-DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo: co
- untdown e mezzanotte\n- Il drink della serata solo nelle storie\n- Gira 
- “come andiamo” prima e “come torniamo” dopo\n\nApp: https://gabrie
- lquario03-rgb.github.io/calendario_HSAT/
-URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DESCRIPTION:Quando l’hai programmato\, segnalo fatto: https://gabrielquar
+ io03-rgb.github.io/calendario_HSAT/#programma-d31\n\nRuolo: Riprese\, Comm
+ unity\n\nCosa fare:\n- Storie dal vivo: countdown e mezzanotte\n- Il drink
+  della serata solo nelle storie\n- Gira “come andiamo” prima e “come
+  torniamo” dopo\n\nApp: https://gabrielquario03-rgb.github.io/calendario
+ _HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/#programma-d31
 DTSTART;TZID=Europe/Rome:20261231T220000
 DTEND;TZID=Europe/Rome:20261231T223000
 BEGIN:VALARM
@@ -444,10 +540,15 @@ ACTION:DISPLAY
 DESCRIPTION:Uscita · Capodanno: il nostro evento
 TRIGGER:PT0M
 END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tra 15 minuti: programma Uscita · Capodanno: il nostro evento
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d31-prep@hsat
-DTSTAMP:20261203T222153Z
+DTSTAMP:20261203T223615Z
 SUMMARY:Prepara · Capodanno: il nostro evento
 DESCRIPTION:Si pubblica giovedì 31 dicembre\, 22:00\nRuolo: Riprese\, Comm
  unity\n\nCosa fare:\n- Storie dal vivo: countdown e mezzanotte\n- Il drink

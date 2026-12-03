@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSAT · Pannello</title>
+<meta name="theme-color" content="#151A21">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="admin.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sobrio, da banco di regia
+   IDEA: il quaderno di produzione: a sinistra si scrive, a destra si vede il programma
+   PICTURE: la lista dei compiti con posti e nomi
+   COLOUR and TYPE: ardesia e ghiaccio, colori dei formati; Inter Tight
+   LAYOUT: due colonne su desktop, una su schermi stretti */
+:root{--bg:#F1F3F4;--card:#FFFFFF;--ink:#151A21;--mut:#5B6470;--line:#C9CED4;--soft:#E1E5E8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 'Inter Tight',system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #4FC8FF;outline-offset:2px}
+.bar{background:#151A21;color:#F1F3F4;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;gap:16px}
+.bar b{letter-spacing:.24em;font-weight:700}
+.bar .r{display:flex;gap:10px;align-items:center;font-size:13px;color:#9AA6B2}
+.tabs{display:flex;gap:6px}
+.tabs button{background:none;border:1px solid #2A313B;color:#C9CED4;height:36px;padding:0 14px;border-radius:18px}
+.tabs button[aria-current=page]{background:#F1F3F4;color:#151A21;border-color:#F1F3F4}
+.wrap{max-width:1240px;margin:0 auto;padding:24px;display:grid;grid-template-columns:380px minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}}
+h1{font-size:28px;font-weight:300;letter-spacing:-.02em;margin:0 0 4px}
+h2{font-size:18px;font-weight:500;margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);padding:18px}
+label{display:block;font-size:12px;color:var(--mut);margin:12px 0 4px}
+input,select,textarea{width:100%;height:40px;border:1px solid var(--line);background:#fff;padding:0 10px;font-size:15px}
+textarea{height:110px;padding:8px 10px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.checks{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}.checks label{display:flex;gap:6px;align-items:center;margin:0;color:var(--ink);font-size:14px}.checks input{width:auto;height:auto}
+.btn{height:40px;padding:0 16px;border:1px solid var(--ink);background:var(--card)}
+.btn.dark{background:var(--ink);color:#F1F3F4}
+.btn.small{height:32px;padding:0 10px;font-size:13px;border-color:var(--line)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.grp{font-size:12px;color:var(--mut);padding:18px 0 6px;display:flex;justify-content:space-between}
+.item{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:14px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.when{font-weight:500;font-variant-numeric:tabular-nums}
+.pill{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 9px;border-radius:11px;background:#151A21;font-size:12px;font-weight:500}
+.dot{width:7px;height:7px;border-radius:50%}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--mut);margin-top:4px}
+.slots{font-size:12px}.done{color:#17703F;font-weight:500}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.filters button{height:32px;padding:0 12px;border:1px solid var(--line);background:var(--card);border-radius:16px;font-size:13px}
+.filters button[aria-pressed=true]{background:var(--ink);color:#F1F3F4;border-color:var(--ink)}
+.msg{font-size:13px;color:var(--mut);margin-top:10px}
+.center{max-width:460px;margin:12vh auto;padding:0 24px}
+.err{color:#B3261E}
+</style>
+</head>
+<body>
+<div id="root"><div class="center"><h1>HSAT · Pannello</h1><p class="msg">Caricamento…</p></div></div>
+<script>
+{
+const FB = null;
+const ADMIN = "";
+const SEED = [{"id": "d06u", "date": "2026-12-06", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata, giorno 1", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo: viaggio, prime piste, pranzo in baita, après (niente feed fino al 10)", "Salva le storie nell’highlight Gite", "Regola 3 a 1: tre clip di montagna o gruppo per una di festa", "Gira per il lancio: arrivo, prima discesa, gruppo, frasi in seggiovia, tipi di persone in pista"], "prep": true, "max": 2}, {"id": "d07u", "date": "2026-12-07", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata + Super G con Ernia", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo sulle piste", "Après del Super G: il gruppo sotto il palco, gira per il reel del 17", "Tag a Super G ed Ernia nelle storie"], "prep": false, "max": 2}, {"id": "d08u", "date": "2026-12-08", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata, giorno 3", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo", "Sondaggio: “Domani ultimo giorno: pista o après?”"], "prep": false, "max": 2}, {"id": "d09u", "date": "2026-12-09", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata, giorno 4", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo", "Clip per il recap di domenica"], "prep": false, "max": 2}, {"id": "d09", "date": "2026-12-09", "time": "20:00", "fmt": "Storie", "plat": "IG", "title": "Domani si parte: il lancio", "roles": ["Community"], "todo": ["Storia teaser: “Domani alle 19:30”", "Avvisa il gruppo: tutti pronti a ricondividere"], "prep": false, "max": 2}, {"id": "d10a", "date": "2026-12-10", "time": "19:30", "fmt": "Reel", "plat": "IG+TT", "title": "Lancio: “Quello che vedi è solo la punta”", "roles": ["Montaggio", "Community"], "todo": ["Il logo emerge, poi i momenti migliori del 6-9 e del rullino", "Solo clip con persone e montagna, nessuna bottiglia", "Chiudi con “Capodanno: lunedì 14 vi diciamo tutto”", "Outro di 2 secondi con il logo", "Tutto il gruppo ricondivide alle 19:30"], "prep": true, "max": 2}, {"id": "d10b", "date": "2026-12-10", "time": "21:00", "fmt": "Storie", "plat": "IG", "title": "Sondaggio “Sci o snowboard?”", "roles": ["Community"], "todo": ["Sondaggio nelle storie", "Ricondividi il reel di lancio"], "prep": false, "max": 2}, {"id": "d11", "date": "2026-12-11", "time": "12:30", "fmt": "Carosello", "plat": "IG", "title": "La notte dopo: le 10 foto", "roles": ["Montaggio"], "todo": ["Le 10 foto migliori, almeno 4 di montagna o gruppo", "Copertina senza bottiglie", "Tag a tutti i partecipanti", "Ultima slide: “Capodanno: lunedì vi diciamo tutto”"], "prep": true, "max": 2}, {"id": "d11s", "date": "2026-12-11", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Repost dei tag del 6-9", "roles": ["Community"], "todo": ["Ricondividi le storie in cui siete taggati", "Salva tutto nell’highlight Gite"], "prep": false, "max": 2}, {"id": "d12", "date": "2026-12-12", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Storie veloci", "roles": ["Community"], "todo": ["Un sondaggio", "Un repost", "Una foto dal telefono"], "prep": false, "max": 2}, {"id": "d13", "date": "2026-12-13", "time": "20:30", "fmt": "Reel", "plat": "IG+TT", "title": "4 giorni sulla neve in 40 secondi", "roles": ["Montaggio"], "todo": ["Un secondo per ogni momento dal 6 al 9", "Audio di tendenza della settimana"], "prep": true, "max": 2}, {"id": "d14", "date": "2026-12-14", "time": "19:30", "fmt": "Reel", "plat": "IG+TT", "title": "Annuncio Capodanno", "roles": ["Montaggio"], "todo": ["Animazione del logo in giallo", "Testo: “L’ultima punta dell’anno. 31 dicembre”"], "prep": true, "max": 2}, {"id": "d15", "date": "2026-12-15", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Storie veloci", "roles": ["Community"], "todo": ["Un sondaggio", "Un repost", "Una foto dal telefono"], "prep": false, "max": 2}, {"id": "d16", "date": "2026-12-16", "time": "12:30", "fmt": "Carosello", "plat": "IG", "title": "Capodanno + sciate 26-30", "roles": ["Montaggio"], "todo": ["Slide del 31: posto, orari, prezzo, iscrizione", "Slide delle sciate di fine anno", "Template carosello della direzione A"], "prep": true, "max": 2}, {"id": "d17", "date": "2026-12-17", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Punta dell’iceberg: Capodanno", "roles": ["Community"], "todo": ["Primo indizio sulla location", "Poi un indizio al giorno"], "prep": false, "max": 2}, {"id": "d17r", "date": "2026-12-17", "time": "20:30", "fmt": "Reel", "plat": "IG+TT", "title": "Ernia al Super G", "roles": ["Montaggio"], "todo": ["Clip del gruppo sotto il palco del 7", "Il momento in cui parte il pezzo", "Brano dalla libreria audio di Instagram, non il live registrato", "Testo: “Super G, 7 dicembre”"], "prep": true, "max": 2}, {"id": "d18", "date": "2026-12-18", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Storie veloci", "roles": ["Community"], "todo": ["Un sondaggio", "Un repost", "Una foto dal telefono"], "prep": false, "max": 2}, {"id": "d19", "date": "2026-12-19", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Storie veloci", "roles": ["Community"], "todo": ["Un sondaggio", "Un repost", "Una foto dal telefono"], "prep": false, "max": 2}, {"id": "d20", "date": "2026-12-20", "time": "20:30", "fmt": "Reel", "plat": "IG+TT", "title": "Trend: tipi di persone in pista", "roles": ["Montaggio"], "todo": ["Clip girate il 6-9", "Ognuno interpreta un tipo, scritto a schermo"], "prep": true, "max": 2}, {"id": "d21", "date": "2026-12-21", "time": "19:30", "fmt": "Reel", "plat": "IG+TT", "title": "Le frasi che senti solo in seggiovia", "roles": ["Montaggio"], "todo": ["Clip girate in seggiovia il 6-9", "Una frase per persona, scritta a schermo"], "prep": true, "max": 2}, {"id": "d22", "date": "2026-12-22", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Storie veloci", "roles": ["Community"], "todo": ["Un sondaggio", "Un repost", "Una foto dal telefono"], "prep": false, "max": 2}, {"id": "d23", "date": "2026-12-23", "time": "19:30", "fmt": "Reel", "plat": "IG+TT", "title": "Auguri in fila", "roles": ["Riprese", "Montaggio"], "todo": ["Girare entro il 21: ognuno dice “auguri” a modo suo", "L’ultimo in tuta da sci"], "prep": true, "max": 2}, {"id": "d24", "date": "2026-12-24", "time": "10:00", "fmt": "Storie", "plat": "IG", "title": "Auguri", "roles": ["Community"], "todo": ["Storia di auguri, niente feed"], "prep": false, "max": 2}, {"id": "d25", "date": "2026-12-25", "time": "18:30", "fmt": "Storie", "plat": "IG", "title": "Storie veloci", "roles": ["Community"], "todo": ["Un repost", "Una foto dal telefono"], "prep": false, "max": 2}, {"id": "d26u", "date": "2026-12-26", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata di fine anno, giorno 1", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo", "Regola 3 a 1"], "prep": true, "max": 2}, {"id": "d27u", "date": "2026-12-27", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata di fine anno, giorno 2", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo"], "prep": false, "max": 2}, {"id": "d27r", "date": "2026-12-27", "time": "21:00", "fmt": "Reel", "plat": "IG+TT", "title": "Après del weekend", "roles": ["Montaggio"], "todo": ["Balli in scarponi, inquadratura fissa sulle persone", "Niente bottiglie al centro"], "prep": true, "max": 2}, {"id": "d28u", "date": "2026-12-28", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata di fine anno, giorno 3", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo: “mancano 3 giorni”"], "prep": false, "max": 2}, {"id": "d29u", "date": "2026-12-29", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata di fine anno, giorno 4", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo"], "prep": false, "max": 2}, {"id": "d29r", "date": "2026-12-29", "time": "19:30", "fmt": "Reel", "plat": "IG+TT", "title": "Sotto la superficie: prepariamo Capodanno", "roles": ["Montaggio"], "todo": ["Allestimento, prove luci, palloncini", "Chiudi con “Ci vediamo il 31”"], "prep": true, "max": 2}, {"id": "d30u", "date": "2026-12-30", "time": null, "fmt": "Uscita", "plat": "", "title": "Sciata di fine anno, giorno 5", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo"], "prep": false, "max": 2}, {"id": "d30c", "date": "2026-12-30", "time": "12:30", "fmt": "Carosello", "plat": "IG", "title": "Capodanno: ultimi posti e info pratiche", "roles": ["Montaggio"], "todo": ["Orari e indirizzo", "Cosa portare, come arrivare"], "prep": true, "max": 2}, {"id": "d31", "date": "2026-12-31", "time": "22:00", "fmt": "Uscita", "plat": "", "title": "Capodanno: il nostro evento", "roles": ["Riprese", "Community"], "todo": ["Storie dal vivo: countdown e mezzanotte", "Il drink della serata solo nelle storie", "Gira “come andiamo” prima e “come torniamo” dopo"], "prep": true, "max": 2}, {"id": "j01", "date": "2027-01-01", "time": "20:00", "fmt": "Reel", "plat": "IG+TT", "title": "Come andiamo vs come torniamo", "roles": ["Montaggio"], "todo": ["Ironia sulla stanchezza: alba, scarponi, trucco sfatto", "Mai sull’ubriachezza"], "prep": true, "max": 2}, {"id": "i01", "fmt": "Reel", "plat": "IG+TT", "title": "POV: “quest’anno imparo a sciare”", "roles": ["Riprese", "Montaggio"], "todo": ["La persona meno capace del gruppo, dalle cadute alla prima discesa decente", "Girato durante una sciata, clip da 2-3 secondi"], "date": null, "time": null, "prep": false, "max": 2}, {"id": "i02", "fmt": "Reel", "plat": "IG+TT", "title": "9:00 in pista vs 16:00 all’après", "roles": ["Riprese", "Montaggio"], "todo": ["Schermo diviso, stessa persona", "Stessa inquadratura, due stati d’animo"], "date": null, "time": null, "prep": false, "max": 2}, {"id": "i03", "fmt": "Reel", "plat": "IG+TT", "title": "Sciatore vs snowboarder", "roles": ["Riprese", "Montaggio"], "todo": ["Chi arriva prima alla baita", "Si scommette un giro di cioccolate"], "date": null, "time": null, "prep": false, "max": 2}, {"id": "i04", "fmt": "Reel", "plat": "IG+TT", "title": "Rate the outfit", "roles": ["Riprese", "Montaggio"], "todo": ["Sfilata in tuta da sci nel parcheggio", "Voto da 1 a 10 a schermo"], "date": null, "time": null, "prep": false, "max": 2}, {"id": "i05", "fmt": "Reel", "plat": "IG+TT", "title": "Balli in scarponi", "roles": ["Riprese", "Montaggio"], "todo": ["Inquadratura fissa sulle persone, non sul tavolo", "Il pezzo del momento, tutti dentro"], "date": null, "time": null, "prep": false, "max": 2}, {"id": "i06", "fmt": "Reel", "plat": "IG+TT", "title": "Le regole dell’après", "roles": ["Montaggio"], "todo": ["5 regole di stile scritte a schermo", "Mai regole sul bere"], "date": null, "time": null, "prep": false, "max": 2}, {"id": "i07", "fmt": "Reel", "plat": "IG+TT", "title": "Primo giorno: chi scia per la prima volta", "roles": ["Riprese", "Montaggio"], "todo": ["Una persona alla prima volta con voi", "Dal noleggio alla prima discesa"], "date": null, "time": null, "prep": false, "max": 2}, {"id": "i08", "fmt": "Storie", "plat": "IG", "title": "Sondaggio della settimana", "roles": ["Community"], "todo": ["Una domanda tipo “Campiglio o Livigno?”", "Ricondividi i risultati il giorno dopo"], "date": null, "time": null, "prep": false, "max": 2}];
+const REPO = 'gabrielquario03-rgb/calendario_hsat';
+const FMT = {Reel:'#4FC8FF', Storie:'#FF7AC6', Carosello:'#7CF3D6', Uscita:'#F1F3F4'};
+const ROLES = ['Riprese', 'Montaggio', 'Community'];
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GG = ['dom','lun','mar','mer','gio','ven','sab'], MESI = ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
+const dl = iso => { const d = new Date(iso + 'T12:00:00Z'); return `${GG[d.getUTCDay()]} ${d.getUTCDate()} ${MESI[d.getUTCMonth()]}`; };
+const S = {tab: 'tasks', tasks: [], members: [], edit: null, filter: 'Tutti', msg: '', ghToken: ''};
+try { S.ghToken = localStorage.getItem('hsat-gh') || ''; } catch (e) {}
+let fb = null, me = null;
+const root = document.getElementById('root');
+
+function pill(f) { return `<span class="pill" style="color:${FMT[f] || '#F1F3F4'}"><span class="dot" style="background:${FMT[f] || '#F1F3F4'}"></span>${esc(f)}</span>`; }
+function center(html) { root.innerHTML = `<div class="center">${html}</div>`; }
+
+function form() {
+  const t = S.edit || {fmt: 'Reel', plat: 'IG+TT', roles: ['Montaggio'], max: 2, prep: true, todo: []};
+  return `<div class="card"><h2>${S.edit && S.edit.id ? 'Modifica compito' : 'Nuovo compito'}</h2>
+  <label for="f-title">Titolo</label><input id="f-title" value="${esc(t.title || '')}" placeholder="Es. Reel après del weekend">
+  <div class="row2"><div><label for="f-fmt">Formato</label><select id="f-fmt">${Object.keys(FMT).map(f => `<option ${t.fmt === f ? 'selected' : ''}>${f}</option>`).join('')}</select></div>
+  <div><label for="f-plat">Dove</label><select id="f-plat"><option value="IG+TT" ${t.plat === 'IG+TT' ? 'selected' : ''}>Instagram + TikTok</option><option value="IG" ${t.plat === 'IG' ? 'selected' : ''}>Solo Instagram</option><option value="" ${!t.plat ? 'selected' : ''}>Nessuna (uscita)</option></select></div></div>
+  <label>Ruoli</label><div class="checks">${ROLES.map(r => `<label><input type="checkbox" class="f-role" value="${r}" ${(t.roles || []).includes(r) ? 'checked' : ''}>${r}</label>`).join('')}</div>
+  <div class="row2"><div><label for="f-date">Data (vuota = idea video)</label><input id="f-date" type="date" value="${esc(t.date || '')}"></div><div><label for="f-time">Ora (vuota = tutto il giorno)</label><input id="f-time" type="time" value="${esc(t.time || '')}"></div></div>
+  <div class="row2"><div><label for="f-max">Persone massime</label><input id="f-max" type="number" min="1" max="10" value="${t.max || 2}"></div><div><label>&nbsp;</label><div class="checks"><label><input type="checkbox" id="f-prep" ${t.prep ? 'checked' : ''}>Promemoria “Prepara” 2 giorni prima</label></div></div></div>
+  <label for="f-todo">Cosa fare (una riga per voce)</label><textarea id="f-todo">${esc((t.todo || []).join('\n'))}</textarea>
+  <div class="actions"><button class="btn dark" data-act="save">${S.edit && S.edit.id ? 'Salva modifiche' : 'Aggiungi compito'}</button>${S.edit ? '<button class="btn" data-act="cancel">Annulla</button>' : ''}</div>
+  <p class="msg ${S.msgErr ? 'err' : ''}">${esc(S.msg)}</p></div>
+  <div class="card" style="margin-top:16px"><h2>Calendari del telefono</h2><p class="msg" style="margin-top:0">Rigenera i 4 calendari (Tutto, Riprese, Montaggio, Community) con i compiti attuali e li pubblica sul sito. Serve un token GitHub salvato solo su questo Mac.</p>
+  <label for="f-gh">Token GitHub</label><input id="f-gh" type="password" value="${esc(S.ghToken)}" placeholder="github_pat_…" autocomplete="off">
+  <div class="actions"><button class="btn" data-act="saveGh">Salva token</button><button class="btn dark" data-act="publishCal">Pubblica calendari</button></div></div>`;
+}
+
+function taskList() {
+  const f = S.filter;
+  const list = S.tasks.filter(t => f === 'Tutti' || (t.roles || []).includes(f));
+  const dated = list.filter(t => t.date).sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || ''))), ideas = list.filter(t => !t.date);
+  const row = t => { const n = (t.claimedBy || []).length, max = t.max || 2; const names = Object.values(t.claimNames || {}); const free = max - n;
+    const st = t.status === 'done' ? `<span class="done">DONE${t.doneBy ? ' · ' + esc(t.doneBy) : ''}</span>` : `<span class="slots">${free >= 2 ? free + ' persone mancanti' : free === 1 ? '1 persona mancante' : 'In corso'}${names.length ? ' · ' + esc(names.join(', ')) : ''}</span>`;
+    return `<div class="item"><div class="when">${t.date ? dl(t.date) : 'Idea'}<br><span style="font-weight:400;color:var(--mut)">${esc(t.time || (t.date ? 'giornata' : ''))}</span></div><div><div>${esc(t.title)}</div><div class="meta">${pill(t.fmt)}<span>${esc(t.plat === 'IG+TT' ? 'IG · TT' : t.plat || '')}</span><span>${esc((t.roles || []).join(' · '))}</span></div><div style="margin-top:4px">${st}</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><button class="btn small" data-edit="${esc(t.id)}">Modifica</button>${n || t.status ? `<button class="btn small" data-reset="${esc(t.id)}">Azzera</button>` : ''}<button class="btn small" data-del="${esc(t.id)}">Elimina</button></div></div>`; };
+  const empty = !S.tasks.length && SEED ? '<div class="card" style="margin-bottom:16px"><h2>Database vuoto</h2><p class="msg" style="margin-top:0">Importa il piano di dicembre e le idee video come punto di partenza.</p><button class="btn dark" data-act="import">Importa il piano di dicembre</button></div>' : '';
+  return `${empty}<div class="filters">${['Tutti'].concat(ROLES).map(r => `<button data-filter="${r}" aria-pressed="${S.filter === r}">${r}</button>`).join('')}</div>
+  <div class="grp"><span>Con data</span><span>${dated.length}</span></div>${dated.map(row).join('') || '<p class="msg">Nessun compito.</p>'}
+  <div class="grp"><span>Video tipo e idee</span><span>${ideas.length}</span></div>${ideas.map(row).join('') || '<p class="msg">Nessuna idea.</p>'}`;
+}
+
+function membersView() {
+  return `<div class="card"><h2>Aggiungi una persona</h2><p class="msg" style="margin-top:0">Solo le email in questa lista possono vedere e prendere i compiti.</p>
+  <label for="m-email">Email Google</label><input id="m-email" type="email" placeholder="nome@gmail.com"><label for="m-name">Nome (facoltativo)</label><input id="m-name">
+  <div class="actions"><button class="btn dark" data-act="addMember">Aggiungi</button></div><p class="msg ${S.msgErr ? 'err' : ''}">${esc(S.msg)}</p></div>`;
+}
+function membersList() {
+  return `<div class="grp"><span>Membri</span><span>${S.members.length}</span></div>` + (S.members.map(m => `<div class="item" style="grid-template-columns:minmax(0,1fr) auto"><div>${esc(m.name || '')}<div class="meta">${esc(m.id)}</div></div><div><button class="btn small" data-delm="${esc(m.id)}">Togli</button></div></div>`).join('') || '<p class="msg">Ancora nessuno.</p>');
+}
+
+function render() {
+  if (!FB) { center('<h1>HSAT · Pannello</h1><p class="msg">Firebase non è ancora collegato.</p>'); return; }
+  if (!me) { center(`<h1>HSAT · Pannello</h1><p class="msg">Accesso riservato a chi gestisce HSAT.</p><div class="actions"><button class="btn dark" data-act="login">Entra con Google</button></div><p class="msg err">${esc(S.msg)}</p>`); return; }
+  if ((me.email || '').toLowerCase() !== ADMIN.toLowerCase()) { center(`<h1>Non autorizzato</h1><p class="msg">${esc(me.email)} non è l’account del pannello.</p><div class="actions"><button class="btn" data-act="logout">Esci</button></div>`); return; }
+  const left = S.tab === 'tasks' ? form() : membersView();
+  const right = S.tab === 'tasks' ? taskList() : membersList();
+  root.innerHTML = `<div class="bar"><b>HSAT · PANNELLO</b><div class="tabs"><button data-tab="tasks" ${S.tab === 'tasks' ? 'aria-current="page"' : ''}>Compiti</button><button data-tab="members" ${S.tab === 'members' ? 'aria-current="page"' : ''}>Membri</button></div><div class="r">${esc(me.email)}<button class="btn small" style="color:#F1F3F4;border-color:#2A313B;background:none" data-act="logout">Esci</button></div></div><div class="wrap"><div>${left}</div><div>${right}</div></div>`;
+}
+function say(m, err) { S.msg = m; S.msgErr = !!err; render(); }
+
+function readForm() {
+  const v = id => document.getElementById(id).value.trim();
+  const roles = [...document.querySelectorAll('.f-role:checked')].map(x => x.value);
+  return {title: v('f-title'), fmt: v('f-fmt'), plat: v('f-plat'), roles, date: v('f-date') || null, time: v('f-time') || null,
+    max: Math.max(1, Math.min(10, parseInt(v('f-max'), 10) || 2)), prep: document.getElementById('f-prep').checked && !!v('f-date'),
+    todo: v('f-todo').split('\n').map(x => x.trim()).filter(Boolean)};
+}
+
+async function act(a, el) {
+  const {A, F, auth, db} = fb;
+  try {
+    if (a === 'login') { await A.signInWithPopup(auth, new A.GoogleAuthProvider()); return; }
+    if (a === 'logout') { await A.signOut(auth); return; }
+    if (a === 'cancel') { S.edit = null; say(''); return; }
+    if (a === 'save') {
+      const d = readForm();
+      if (!d.title) return say('Scrivi un titolo.', true);
+      if (!d.roles.length) return say('Scegli almeno un ruolo.', true);
+      if (S.edit && S.edit.id) { await F.updateDoc(F.doc(db, 'tasks', S.edit.id), d); S.edit = null; return say('Modifiche salvate.'); }
+      await F.addDoc(F.collection(db, 'tasks'), Object.assign(d, {claimedBy: [], claimNames: {}, createdAt: F.serverTimestamp()}));
+      S.edit = null; return say('Compito aggiunto.');
+    }
+    if (a === 'import') {
+      const b = F.writeBatch(db);
+      SEED.forEach(t => b.set(F.doc(db, 'tasks', t.id), Object.assign({}, t, {claimedBy: [], claimNames: {}})));
+      await b.commit(); return say('Piano importato: ' + SEED.length + ' compiti.');
+    }
+    if (a === 'addMember') {
+      const e = document.getElementById('m-email').value.trim().toLowerCase(), n = document.getElementById('m-name').value.trim();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)) return say('Email non valida.', true);
+      await F.setDoc(F.doc(db, 'members', e), {name: n, addedAt: F.serverTimestamp()}); return say(e + ' aggiunto.');
+    }
+    if (a === 'saveGh') { S.ghToken = document.getElementById('f-gh').value.trim(); try { localStorage.setItem('hsat-gh', S.ghToken); } catch (e) {} return say('Token salvato su questo Mac.'); }
+    if (a === 'publishCal') { await publishCalendars(); return; }
+  } catch (e) { say('Errore: ' + (e.code || e.message), true); }
+}
+
+/* calendars (.ics) regenerated from the database and committed to GitHub */
+const BASE = 'https://gabrielquario03-rgb.github.io/calendario_HSAT/';
+function icsFile(name, role) {
+  const pad = n => String(n).padStart(2, '0');
+  const e2 = x => String(x).replace(/\\/g, '\\\\').replace(/[,;]/g, m => '\\' + m).replace(/\n/g, '\\n');
+  const add = (d, n) => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  const out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//HSAT//Promemoria//IT', 'METHOD:PUBLISH', 'X-WR-CALNAME:' + name, 'X-WR-TIMEZONE:Europe/Rome', 'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H'];
+  const ev = (uid, date, time, title, desc, url, pub) => {
+    const d = date.replace(/-/g, ''); out.push('BEGIN:VEVENT', 'UID:' + uid, 'DTSTAMP:' + stamp, 'SUMMARY:' + e2(title), 'DESCRIPTION:' + e2(desc), 'URL:' + url);
+    if (time) { const [h, m] = time.split(':').map(Number), em = h * 60 + m + 30; out.push(`DTSTART;TZID=Europe/Rome:${d}T${pad(h)}${pad(m)}00`, `DTEND;TZID=Europe/Rome:${d}T${pad(Math.floor(em / 60) % 24)}${pad(em % 60)}00`, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + e2(title), 'TRIGGER:PT0M', 'END:VALARM'); if (pub) out.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + e2('Tra 15 minuti: programma ' + title), 'TRIGGER:-PT15M', 'END:VALARM'); }
+    else out.push('DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + add(date, 1).replace(/-/g, ''), 'TRANSP:TRANSPARENT', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + e2(title), 'TRIGGER:-PT4H', 'END:VALARM');
+    out.push('END:VEVENT');
+  };
+  S.tasks.filter(t => t.date && t.status !== 'done' && (!role || (t.roles || []).includes(role))).forEach(t => {
+    const link = BASE + '#programma-' + t.id;
+    const body = 'Ruolo: ' + (t.roles || []).join(', ') + '\n\nCosa fare:\n' + (t.todo || []).map(x => '- ' + x).join('\n') + '\n\nApp: ' + BASE;
+    ev(t.id + '-pub@hsat', t.date, t.time, t.fmt + ' · ' + t.title, 'Quando l’hai programmato, segnalo fatto: ' + link + '\n\n' + body, link, true);
+    if (t.prep) ev(t.id + '-prep@hsat', add(t.date, -2), '19:00', 'Prepara · ' + t.title, 'Si pubblica ' + t.date + (t.time ? ' ' + t.time : '') + '\n' + body, BASE, false);
+  });
+  out.push('END:VCALENDAR');
+  return out.join('\r\n') + '\r\n';
+}
+async function publishCalendars() {
+  if (!S.ghToken) return say('Prima salva il token GitHub.', true);
+  const files = [['tutto', 'HSAT · Tutto', null], ['riprese', 'HSAT · Riprese', 'Riprese'], ['montaggio', 'HSAT · Montaggio', 'Montaggio'], ['community', 'HSAT · Community', 'Community']];
+  say('Pubblico i calendari…');
+  for (const [f, n, r] of files) {
+    const path = 'calendari/' + f + '.ics', url = `https://api.github.com/repos/${REPO}/contents/${path}`;
+    const h = {Authorization: 'Bearer ' + S.ghToken, Accept: 'application/vnd.github+json'};
+    const cur = await fetch(url, {headers: h}); const sha = cur.ok ? (await cur.json()).sha : undefined;
+    const content = btoa(unescape(encodeURIComponent(icsFile(n, r))));
+    const res = await fetch(url, {method: 'PUT', headers: h, body: JSON.stringify({message: 'Calendari aggiornati dal pannello', content, sha})});
+    if (!res.ok) return say('GitHub ha rifiutato ' + path + ' (' + res.status + '). Controlla il token.', true);
+  }
+  say('Calendari pubblicati. I telefoni li aggiornano nelle prossime ore.');
+}
+
+document.addEventListener('click', ev => {
+  const t = ev.target.closest('[data-act],[data-tab],[data-edit],[data-del],[data-reset],[data-filter],[data-delm]');
+  if (!t || !fb) return;
+  const ds = t.dataset, {F, db} = fb;
+  if (ds.tab) { S.tab = ds.tab; S.msg = ''; render(); return; }
+  if (ds.filter) { S.filter = ds.filter; render(); return; }
+  if (ds.edit) { S.edit = S.tasks.find(x => x.id === ds.edit) || null; S.msg = ''; render(); window.scrollTo(0, 0); return; }
+  if (ds.del) { const x = S.tasks.find(y => y.id === ds.del); if (x && confirmIn(t, 'Eliminare?')) F.deleteDoc(F.doc(db, 'tasks', ds.del)).catch(e => say('Errore: ' + e.code, true)); return; }
+  if (ds.reset) { if (confirmIn(t, 'Azzerare?')) F.updateDoc(F.doc(db, 'tasks', ds.reset), {claimedBy: [], claimNames: {}, status: F.deleteField(), doneBy: F.deleteField(), doneAt: F.deleteField()}).catch(e => say('Errore: ' + e.code, true)); return; }
+  if (ds.delm) { if (confirmIn(t, 'Togliere?')) F.deleteDoc(F.doc(db, 'members', ds.delm)).catch(e => say('Errore: ' + e.code, true)); return; }
+  if (ds.act) act(ds.act, t);
+});
+/* two-step confirm inside the button itself (no browser dialogs) */
+function confirmIn(btn, label) {
+  if (btn.dataset.armed) return true;
+  const old = btn.textContent; btn.dataset.armed = '1'; btn.textContent = label; btn.style.borderColor = '#E01E1E'; btn.style.color = '#B3261E';
+  setTimeout(() => { if (btn.isConnected) { delete btn.dataset.armed; btn.textContent = old; btn.style.borderColor = ''; btn.style.color = ''; } }, 3000);
+  return false;
+}
+
+(async () => {
+  if (!FB) { render(); return; }
+  try {
+    const base = 'https://www.gstatic.com/firebasejs/10.12.2/';
+    const [AppM, A, F] = await Promise.all([import(base + 'firebase-app.js'), import(base + 'firebase-auth.js'), import(base + 'firebase-firestore.js')]);
+    const app = AppM.initializeApp(FB);
+    fb = {A, F, auth: A.getAuth(app), db: F.getFirestore(app)};
+    let un1 = null, un2 = null;
+    A.onAuthStateChanged(fb.auth, u => {
+      me = u; if (un1) { un1(); un1 = null; } if (un2) { un2(); un2 = null; }
+      if (u && (u.email || '').toLowerCase() === ADMIN.toLowerCase()) {
+        un1 = F.onSnapshot(F.collection(fb.db, 'tasks'), s => { S.tasks = s.docs.map(d => Object.assign({id: d.id}, d.data())); render(); }, e => say('Errore lettura compiti: ' + e.code, true));
+        un2 = F.onSnapshot(F.collection(fb.db, 'members'), s => { S.members = s.docs.map(d => Object.assign({id: d.id}, d.data())); render(); }, e => say('Errore lettura membri: ' + e.code, true));
+      }
+      render();
+    });
+  } catch (e) { center('<h1>HSAT · Pannello</h1><p class="msg err">Non riesco a caricare Firebase.</p>'); }
+})();
+}
+</script>
+</body>
+</html>

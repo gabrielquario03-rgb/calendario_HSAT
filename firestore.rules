@@ -1,0 +1,56 @@
+rules_version = '2';
+// Regole del database HSAT. Da incollare in Firebase > Firestore > Regole.
+// Se il pannello lo usi con un'altra email, cambia solo la riga ADMIN qui sotto.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+    function myEmail() { return request.auth.token.email.lower(); }
+    function isAdmin() { return signedIn() && myEmail() == 'heets.alcoltime@gmail.com'; } // ADMIN
+    function isMember() {
+      return signedIn() && (isAdmin() || exists(/databases/$(database)/documents/members/$(myEmail())));
+    }
+    function changedOnly(keys) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys);
+    }
+
+    // Prendere o lasciare un compito: solo il proprio nome, massimo "max" persone.
+    function claimChange() {
+      let before = resource.data.get('claimedBy', []);
+      let after = request.resource.data.get('claimedBy', []);
+      let uid = request.auth.uid;
+      return changedOnly(['claimedBy', 'claimNames'])
+        && after.size() <= resource.data.get('max', 2)
+        && after.size() == after.toSet().size()
+        && after.toSet().difference(before.toSet()).hasOnly([uid])
+        && before.toSet().difference(after.toSet()).hasOnly([uid])
+        && request.resource.data.get('claimNames', {}).diff(resource.data.get('claimNames', {})).affectedKeys().hasOnly([uid]);
+    }
+    // Segnare DONE: solo chi ha preso il compito.
+    function doneChange() {
+      return changedOnly(['status', 'doneBy', 'doneAt'])
+        && request.auth.uid in resource.data.get('claimedBy', [])
+        && request.resource.data.status == 'done';
+    }
+
+    // Lista membri: la vede e la cambia solo chi gestisce; ognuno può controllare solo sé stesso.
+    match /members/{email} {
+      allow read: if isAdmin() || (signedIn() && email == myEmail());
+      allow write: if isAdmin();
+    }
+
+    // Compiti: li leggono solo i membri; li crea, cambia e cancella solo chi gestisce.
+    match /tasks/{id} {
+      allow read: if isMember();
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || (isMember() && (claimChange() || doneChange()));
+    }
+
+    // Tutto il resto è chiuso.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
