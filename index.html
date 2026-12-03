@@ -122,6 +122,11 @@ const D = {"items": [["d06u", "2026-12-06", null, "Uscita", "", "Sciata, giorno 
 const FMT = {Reel:'#4FC8FF', Storie:'#FF7AC6', Carosello:'#7CF3D6', Uscita:'#F1F3F4'};
 const ROLES = [['Riprese','Uscite ed eventi'],['Montaggio','Reel e caroselli'],['Community','Storie, DM e commenti']];
 const GUIDE_V = 1;
+const BASE = 'https://gabrielquario03-rgb.github.io/calendario_HSAT/';
+const CALS = [['Tutto', 'tutto', 'Tutti i contenuti e le uscite'], ['Riprese', 'riprese', 'Uscite ed eventi'], ['Montaggio', 'montaggio', 'Reel e caroselli'], ['Community', 'community', 'Storie, DM e commenti']];
+const calURL = f => BASE + 'calendari/' + f + '.ics';
+const webcal = f => calURL(f).replace(/^https:/, 'webcal:');
+const gcalSub = f => 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(webcal(f));
 const MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
 const GG = ['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -185,7 +190,8 @@ function rowHTML(e) {
 
 function header(right) {
   const lbl = S.roles.size === 3 ? 'Tutti i ruoli' : [...S.roles].join(' · ');
-  return `<div class="top"><div class="brand"><span class="mark">${MARK}</span>${esc(lbl || 'HSAT')}</div>${right || ''}</div>`;
+  const edit = right === undefined && S.screen === 'app' ? '<button class="chip" data-act="edit">Modifica</button>' : (right || '');
+  return `<div class="top"><div class="brand"><span class="mark">${MARK}</span>${esc(lbl || 'HSAT')}</div>${edit}</div>`;
 }
 
 
@@ -228,7 +234,10 @@ function viewSplash() {
 
 function viewRole() {
   const opts = ROLES.map(([n, d]) => { const on = S.roles.has(n); return `<button class="opt${on ? ' on' : ''}" data-role="${n}" aria-pressed="${on}"><span>${n}<small>${d}</small></span><span class="ring">${on ? CHK : ''}</span></button>`; }).join('');
-  return `<div class="app">${header()}<div class="main"><h1>Che ruolo hai?</h1><p class="sub">Puoi sceglierne più di uno. Dopo vedrai le impostazioni da rispettare.</p>${opts}<button class="cta ${S.roles.size ? 'go' : 'off'}" data-act="toGate" ${S.roles.size ? '' : 'aria-disabled="true"'}>Continua</button></div></div>`;
+  const cancel = S.editing ? '<button class="chip" data-act="cancelEdit">Annulla</button>' : '';
+  const title = S.editing ? 'Modifica i tuoi compiti' : 'Che ruolo hai?';
+  const sub = S.editing ? 'Aggiungi o togli ruoli. Poi ripassi le impostazioni e aggiorni il calendario.' : 'Puoi sceglierne più di uno. Dopo vedrai le impostazioni da rispettare.';
+  return `<div class="app">${header(cancel)}<div class="main"><h1>${title}</h1><p class="sub">${sub}</p>${opts}<button class="cta ${S.roles.size ? 'go' : 'off'}" data-act="toGate" ${S.roles.size ? '' : 'aria-disabled="true"'}>Continua</button></div></div>`;
 }
 
 function viewGate() {
@@ -270,17 +279,34 @@ function viewCal() {
 
 function viewGuide() {
   const blocks = ROLES.map(r => r[0]).filter(n => S.roles.has(n)).map(n => `<div class="day"><span>${n}</span></div>` + D.guide[n].map(t => `<div class="row" style="cursor:default"><span>${esc(t)}</span></div>`).join('')).join('');
-  return `<h1>Linee guida</h1><p class="sub">Le regole per i tuoi ruoli. Prima di ogni uscita rifate il controllo, tutti.</p>${blocks}<div style="padding-top:16px"><button class="chip" data-act="regate">Rifai il controllo</button> <button class="chip" data-act="toRole">Cambia ruolo</button></div>`;
+  return `<h1>Linee guida</h1><p class="sub">Le regole per i tuoi ruoli. Prima di ogni uscita rifate il controllo, tutti.</p>${blocks}<div style="padding-top:16px"><button class="chip" data-act="regate">Rifai il controllo</button> <button class="chip" data-act="edit">Modifica compiti</button></div>`;
 }
 
+function calBlockFor(names) { return calBlock(false, names); }
+function calBlock(only, names) {
+  const list = CALS.filter(c => names ? names.includes(c[0]) : (only ? S.roles.has(c[0]) : true));
+  return list.map(([n, f, d]) => `<div class="note" style="margin-top:10px"><div style="display:flex;justify-content:space-between;gap:12px;align-items:baseline"><b>HSAT · ${n}</b><span style="font-size:12px;color:var(--mut)">${d}</span></div><div class="links" style="margin-top:10px"><a class="btn dark" href="${webcal(f)}">iPhone e Mac</a><a class="btn" href="${gcalSub(f)}" target="_blank" rel="noopener">Google Calendar</a><button class="btn" data-copy="${calURL(f)}">Copia link</button></div></div>`).join('');
+}
+function calHelp() {
+  return `<div class="note"><b>Come funziona.</b> Ti iscrivi una volta e il calendario si aggiorna da solo quando cambia il piano. Ogni contenuto ha due eventi: “Prepara” due giorni prima alle 19:00 e la pubblicazione.<br><br><b>iPhone:</b> tocca “iPhone e Mac”, poi “Iscriviti”. Lascia attivi gli avvisi.<br><b>Android e Google:</b> tocca “Google Calendar” e conferma “Aggiungi”. Poi in Impostazioni del calendario → Notifiche scegli “All’ora dell’evento”.</div>`;
+}
+function viewCalSetup() {
+  const removed = (S.prevRoles || []).filter(r => !S.roles.has(r));
+  const rm = removed.length ? `<div class="note"><b>Hai tolto: ${esc(removed.join(', '))}.</b> Togli anche il suo calendario, altrimenti continuano ad arrivare gli avvisi.<br><b>iPhone:</b> app Calendario → Calendari → tocca la “i” accanto a HSAT · ${esc(removed[0])} → Elimina calendario.<br><b>Google:</b> calendar.google.com → tre puntini accanto a HSAT · ${esc(removed[0])} → Rimuovi.</div>` : '';
+  const added = [...S.roles].filter(r => !(S.prevRoles || []).includes(r));
+  const h = S.editing ? 'Aggiorna il calendario' : 'Ricevi gli avvisi nel tuo calendario';
+  const p = S.editing ? (added.length ? 'Iscriviti al calendario dei ruoli nuovi. Quelli che avevi già restano come sono.' : 'Non hai aggiunto ruoli: i calendari che hai già vanno bene.') : 'Un tocco e il calendario del tuo ruolo entra nel telefono. Puoi farlo anche dopo, dalla sezione Iscriviti.';
+  const blocks = S.editing ? CALS.filter(c => added.includes(c[0])).map(c => c[0]) : null;
+  return `<div class="app">${header('')}<div class="main"><h1>${h}</h1><p class="sub">${p}</p>${rm}${blocks ? calBlockFor(blocks) : calBlock(true)}${calHelp()}<button class="cta go" data-act="calDone">Fatto, entra</button><div style="text-align:center;padding-top:6px"><button data-act="calDone" style="background:none;border:0;font-size:14px;color:var(--mut);min-height:44px">Salta per ora</button></div></div></div>`;
+}
 function viewSub() {
   const today = todayISO();
   const up = entries.filter(e => mine(e.item) && e.date >= today).slice(0, 8);
   const rows = up.map(e => `<div class="row" style="align-items:center"><span class="t">${e.time || 'giorn.'}</span><span style="flex:1"><span class="tt">${e.kind === 'prep' ? 'Prepara: ' : ''}${esc(e.item.title)}</span><span class="meta">${esc(dayLabel(e.date))}</span></span><a class="btn" href="${gcalLink(e)}" target="_blank" rel="noopener">+ Google</a></div>`).join('');
   return `<h1>Metti HSAT nel tuo calendario</h1>
-  <div class="note"><b>Calendari condivisi: in arrivo.</b> Appena HSAT crea i calendari Google (Montaggio, Riprese, Community, Uscite ed eventi), qui compaiono i pulsanti per iscriversi da Google e da iPhone, e il calendario si aggiornerà da solo.</div>
-  <div class="day"><span>Intanto: aggiungi i prossimi eventi uno per uno</span></div>${rows || '<p class="empty">Niente in arrivo.</p>'}
-  <div class="note"><b>Avvisi.</b> Su Google: Impostazioni del calendario → Notifiche → “All’ora dell’evento”. Su iPhone: Impostazioni → Calendario → Avvisi predefiniti.</div>`;
+  <div class="day"><span>Iscriviti ai calendari (si aggiornano da soli)</span></div>${calBlock(false)}${calHelp()}
+  <div class="day"><span>Oppure aggiungi un singolo evento</span></div>${rows || '<p class="empty">Niente in arrivo.</p>'}
+`;
 }
 
 function syncNote() {
@@ -305,6 +331,7 @@ function render() {
   if (S.screen === 'splash') { root.innerHTML = viewSplash(); setHands(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) tick = setInterval(setHands, 1000); else tick = setInterval(setHands, 30000); return; }
   if (S.screen === 'role') { root.innerHTML = viewRole(); return; }
   if (S.screen === 'gate') { root.innerHTML = viewGate(); return; }
+  if (S.screen === 'calsetup') { root.innerHTML = viewCalSetup(); return; }
   const body = {fare: viewFare, cal: viewCal, guide: viewGuide, sub: viewSub}[S.tab]();
   const tabs = [['fare', 'Da fare'], ['cal', 'Calendario'], ['guide', 'Linee guida'], ['sub', 'Iscriviti']].map(([k, n]) => `<button data-tab="${k}" ${S.tab === k ? 'aria-current="page"' : ''}>${svg(ICON[k])}${n}</button>`).join('');
   const y = window.scrollY;
@@ -330,6 +357,8 @@ async function loadNames(ids) {
 }
 
 document.addEventListener('click', ev => {
+  const cp = ev.target.closest('[data-copy]');
+  if (cp) { const u = cp.dataset.copy; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { cp.textContent = 'Copiato'; }, () => { cp.textContent = u; }); return; }
   const t = ev.target.closest('[data-role],[data-act],[data-check],[data-tab],[data-open],[data-day],[data-tick]');
   if (!t) return;
   const ds = t.dataset;
@@ -348,11 +377,14 @@ document.addEventListener('click', ev => {
   if (a === 'install' && deferredPrompt) { deferredPrompt.prompt(); deferredPrompt.userChoice.finally(() => { deferredPrompt = null; render(); }); return; }
   if (a === 'splash') { S.screen = S.after; render(); window.scrollTo(0, 0); return; }
   if (a === 'toGate' && S.roles.size) { store.roles = [...S.roles]; save(); S.checks = {}; S.screen = 'gate'; render(); window.scrollTo(0, 0); }
+  else if (a === 'edit') { S.editing = true; S.prevRoles = [...S.roles]; S.screen = 'role'; render(); window.scrollTo(0, 0); }
+  else if (a === 'cancelEdit') { S.editing = false; S.roles = new Set(S.prevRoles || []); S.screen = 'app'; render(); window.scrollTo(0, 0); }
   else if (a === 'toRole') { S.screen = 'role'; render(); window.scrollTo(0, 0); }
   else if (a === 'enter') {
     const keys = []; [...S.roles].forEach(n => D.guide[n].forEach((_, k) => keys.push(n + ':' + k)));
-    if (keys.every(k => S.checks[k])) { store.gate = GUIDE_V; store.roles = [...S.roles]; save(); S.screen = 'app'; S.tab = 'fare'; render(); window.scrollTo(0, 0); }
+    if (keys.every(k => S.checks[k])) { store.gate = GUIDE_V; store.roles = [...S.roles]; save(); S.screen = (store.cal && !S.editing) ? 'app' : 'calsetup'; S.tab = 'fare'; render(); window.scrollTo(0, 0); }
   }
+  else if (a === 'calDone') { store.cal = true; save(); S.editing = false; S.prevRoles = null; S.screen = 'app'; S.tab = 'fare'; render(); window.scrollTo(0, 0); }
   else if (a === 'regate') { S.checks = {}; S.screen = 'gate'; render(); window.scrollTo(0, 0); }
   else if (a === 'past') { S.past = !S.past; S.keepScroll = true; render(); }
   else if (a === 'close' || a === 'closeBg') { S.sheet = null; S.keepScroll = true; render(); }

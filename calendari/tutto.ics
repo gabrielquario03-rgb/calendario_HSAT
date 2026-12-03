@@ -1,0 +1,868 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HSAT//Promemoria//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HSAT · Tutto
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d06u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata\, giorno 1
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo: vi
+ aggio\, prime piste\, pranzo in baita\, après (niente feed fino al 10)\n-
+  Salva le storie nell’highlight Gite\n- Regola 3 a 1: tre clip di montag
+ na o gruppo per una di festa\n- Gira per il lancio: arrivo\, prima discesa
+ \, gruppo\, frasi in seggiovia\, tipi di persone in pista\n\nApp: https://
+ gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata\, giorno 1
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d06u-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Sciata\, giorno 1
+DESCRIPTION:Si pubblica domenica 6 dicembre\nRuolo: Riprese\, Community\n\n
+ Cosa fare:\n- Storie dal vivo: viaggio\, prime piste\, pranzo in baita\, a
+ près (niente feed fino al 10)\n- Salva le storie nell’highlight Gite\n-
+  Regola 3 a 1: tre clip di montagna o gruppo per una di festa\n- Gira per 
+ il lancio: arrivo\, prima discesa\, gruppo\, frasi in seggiovia\, tipi di 
+ persone in pista\n\nApp: https://gabrielquario03-rgb.github.io/calendario_
+ HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261204T190000
+DTEND;TZID=Europe/Rome:20261204T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Sciata\, giorno 1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d07u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata + Super G con Ernia
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo sul
+ le piste\n- Après del Super G: il gruppo sotto il palco\, gira per il ree
+ l del 17\n- Tag a Super G ed Ernia nelle storie\n\nApp: https://gabrielqua
+ rio03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata + Super G con Ernia
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d08u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata\, giorno 3
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n- 
+ Sondaggio: “Domani ultimo giorno: pista o après?”\n\nApp: https://gab
+ rielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata\, giorno 3
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d09u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata\, giorno 4
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n- 
+ Clip per il recap di domenica\n\nApp: https://gabrielquario03-rgb.github.i
+ o/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata\, giorno 4
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d09-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Domani si parte: il lancio
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Storia tease
+ r: “Domani alle 19:30”\n- Avvisa il gruppo: tutti pronti a ricondivide
+ re\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261209T200000
+DTEND;TZID=Europe/Rome:20261209T203000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Domani si parte: il lancio
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d10a-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Lancio: “Quello che vedi è solo la punta”
+DESCRIPTION:Ruolo: Montaggio\, Community\nDove: Instagram e TikTok\n\nCosa 
+ fare:\n- Il logo emerge\, poi i momenti migliori del 6-9 e del rullino\n- 
+ Solo clip con persone e montagna\, nessuna bottiglia\n- Chiudi con “Capo
+ danno: lunedì 14 vi diciamo tutto”\n- Outro di 2 secondi con il logo\n-
+  Tutto il gruppo ricondivide alle 19:30\n\nApp: https://gabrielquario03-rg
+ b.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261210T193000
+DTEND;TZID=Europe/Rome:20261210T200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Lancio: “Quello che vedi è solo la punta”
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d10a-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Lancio: “Quello che vedi è solo la punta”
+DESCRIPTION:Si pubblica giovedì 10 dicembre\, 19:30\nRuolo: Montaggio\, Co
+ mmunity\nDove: Instagram e TikTok\n\nCosa fare:\n- Il logo emerge\, poi i 
+ momenti migliori del 6-9 e del rullino\n- Solo clip con persone e montagna
+ \, nessuna bottiglia\n- Chiudi con “Capodanno: lunedì 14 vi diciamo tut
+ to”\n- Outro di 2 secondi con il logo\n- Tutto il gruppo ricondivide all
+ e 19:30\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261208T190000
+DTEND;TZID=Europe/Rome:20261208T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Lancio: “Quello che vedi è solo la punta”
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d10b-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Sondaggio “Sci o snowboard?”
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Sondaggio ne
+ lle storie\n- Ricondividi il reel di lancio\n\nApp: https://gabrielquario0
+ 3-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261210T210000
+DTEND;TZID=Europe/Rome:20261210T213000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Sondaggio “Sci o snowboard?”
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d11-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Carosello · La notte dopo: le 10 foto
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram\n\nCosa fare:\n- Le 10 foto m
+ igliori\, almeno 4 di montagna o gruppo\n- Copertina senza bottiglie\n- Ta
+ g a tutti i partecipanti\n- Ultima slide: “Capodanno: lunedì vi diciamo
+  tutto”\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261211T123000
+DTEND;TZID=Europe/Rome:20261211T130000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carosello · La notte dopo: le 10 foto
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d11-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · La notte dopo: le 10 foto
+DESCRIPTION:Si pubblica venerdì 11 dicembre\, 12:30\nRuolo: Montaggio\nDov
+ e: Instagram\n\nCosa fare:\n- Le 10 foto migliori\, almeno 4 di montagna o
+  gruppo\n- Copertina senza bottiglie\n- Tag a tutti i partecipanti\n- Ulti
+ ma slide: “Capodanno: lunedì vi diciamo tutto”\n\nApp: https://gabrie
+ lquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261209T190000
+DTEND;TZID=Europe/Rome:20261209T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · La notte dopo: le 10 foto
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d11s-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Repost dei tag del 6-9
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Ricondividi 
+ le storie in cui siete taggati\n- Salva tutto nell’highlight Gite\n\nApp
+ : https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261211T183000
+DTEND;TZID=Europe/Rome:20261211T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Repost dei tag del 6-9
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d12-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Storie veloci
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
+ \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
+ .github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261212T183000
+DTEND;TZID=Europe/Rome:20261212T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Storie veloci
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d13-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · 4 giorni sulla neve in 40 secondi
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Un 
+ secondo per ogni momento dal 6 al 9\n- Audio di tendenza della settimana\n
+ \nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261213T203000
+DTEND;TZID=Europe/Rome:20261213T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · 4 giorni sulla neve in 40 secondi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d13-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · 4 giorni sulla neve in 40 secondi
+DESCRIPTION:Si pubblica domenica 13 dicembre\, 20:30\nRuolo: Montaggio\nDov
+ e: Instagram e TikTok\n\nCosa fare:\n- Un secondo per ogni momento dal 6 a
+ l 9\n- Audio di tendenza della settimana\n\nApp: https://gabrielquario03-r
+ gb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261211T190000
+DTEND;TZID=Europe/Rome:20261211T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · 4 giorni sulla neve in 40 secondi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d14-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Annuncio Capodanno
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Ani
+ mazione del logo in giallo\n- Testo: “L’ultima punta dell’anno. 31 d
+ icembre”\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261214T193000
+DTEND;TZID=Europe/Rome:20261214T200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Annuncio Capodanno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d14-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Annuncio Capodanno
+DESCRIPTION:Si pubblica lunedì 14 dicembre\, 19:30\nRuolo: Montaggio\nDove
+ : Instagram e TikTok\n\nCosa fare:\n- Animazione del logo in giallo\n- Tes
+ to: “L’ultima punta dell’anno. 31 dicembre”\n\nApp: https://gabrie
+ lquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261212T190000
+DTEND;TZID=Europe/Rome:20261212T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Annuncio Capodanno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d15-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Storie veloci
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
+ \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
+ .github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261215T183000
+DTEND;TZID=Europe/Rome:20261215T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Storie veloci
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d16-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Carosello · Capodanno + sciate 26-30
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram\n\nCosa fare:\n- Slide del 31
+ : posto\, orari\, prezzo\, iscrizione\n- Slide delle sciate di fine anno\n
+ - Template carosello della direzione A\n\nApp: https://gabrielquario03-rgb
+ .github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261216T123000
+DTEND;TZID=Europe/Rome:20261216T130000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carosello · Capodanno + sciate 26-30
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d16-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Capodanno + sciate 26-30
+DESCRIPTION:Si pubblica mercoledì 16 dicembre\, 12:30\nRuolo: Montaggio\nD
+ ove: Instagram\n\nCosa fare:\n- Slide del 31: posto\, orari\, prezzo\, isc
+ rizione\n- Slide delle sciate di fine anno\n- Template carosello della dir
+ ezione A\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261214T190000
+DTEND;TZID=Europe/Rome:20261214T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Capodanno + sciate 26-30
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d17-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Punta dell’iceberg: Capodanno
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Primo indizi
+ o sulla location\n- Poi un indizio al giorno\n\nApp: https://gabrielquario
+ 03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261217T183000
+DTEND;TZID=Europe/Rome:20261217T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Punta dell’iceberg: Capodanno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d17r-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Ernia al Super G
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Cli
+ p del gruppo sotto il palco del 7\n- Il momento in cui parte il pezzo\n- B
+ rano dalla libreria audio di Instagram\, non il live registrato\n- Testo: 
+ “Super G\, 7 dicembre”\n\nApp: https://gabrielquario03-rgb.github.io/c
+ alendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261217T203000
+DTEND;TZID=Europe/Rome:20261217T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Ernia al Super G
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d17r-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Ernia al Super G
+DESCRIPTION:Si pubblica giovedì 17 dicembre\, 20:30\nRuolo: Montaggio\nDov
+ e: Instagram e TikTok\n\nCosa fare:\n- Clip del gruppo sotto il palco del 
+ 7\n- Il momento in cui parte il pezzo\n- Brano dalla libreria audio di Ins
+ tagram\, non il live registrato\n- Testo: “Super G\, 7 dicembre”\n\nAp
+ p: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261215T190000
+DTEND;TZID=Europe/Rome:20261215T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Ernia al Super G
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d18-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Storie veloci
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
+ \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
+ .github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261218T183000
+DTEND;TZID=Europe/Rome:20261218T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Storie veloci
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d19-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Storie veloci
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
+ \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
+ .github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261219T183000
+DTEND;TZID=Europe/Rome:20261219T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Storie veloci
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d20-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Trend: tipi di persone in pista
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Cli
+ p girate il 6-9\n- Ognuno interpreta un tipo\, scritto a schermo\n\nApp: h
+ ttps://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261220T203000
+DTEND;TZID=Europe/Rome:20261220T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Trend: tipi di persone in pista
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d20-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Trend: tipi di persone in pista
+DESCRIPTION:Si pubblica domenica 20 dicembre\, 20:30\nRuolo: Montaggio\nDov
+ e: Instagram e TikTok\n\nCosa fare:\n- Clip girate il 6-9\n- Ognuno interp
+ reta un tipo\, scritto a schermo\n\nApp: https://gabrielquario03-rgb.githu
+ b.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261218T190000
+DTEND;TZID=Europe/Rome:20261218T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Trend: tipi di persone in pista
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d21-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Le frasi che senti solo in seggiovia
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Cli
+ p girate in seggiovia il 6-9\n- Una frase per persona\, scritta a schermo\
+ n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261221T193000
+DTEND;TZID=Europe/Rome:20261221T200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Le frasi che senti solo in seggiovia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d21-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Le frasi che senti solo in seggiovia
+DESCRIPTION:Si pubblica lunedì 21 dicembre\, 19:30\nRuolo: Montaggio\nDove
+ : Instagram e TikTok\n\nCosa fare:\n- Clip girate in seggiovia il 6-9\n- U
+ na frase per persona\, scritta a schermo\n\nApp: https://gabrielquario03-r
+ gb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261219T190000
+DTEND;TZID=Europe/Rome:20261219T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Le frasi che senti solo in seggiovia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d22-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Storie veloci
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un sondaggio
+ \n- Un repost\n- Una foto dal telefono\n\nApp: https://gabrielquario03-rgb
+ .github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261222T183000
+DTEND;TZID=Europe/Rome:20261222T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Storie veloci
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d23-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Auguri in fila
+DESCRIPTION:Ruolo: Riprese\, Montaggio\nDove: Instagram e TikTok\n\nCosa fa
+ re:\n- Girare entro il 21: ognuno dice “auguri” a modo suo\n- L’ulti
+ mo in tuta da sci\n\nApp: https://gabrielquario03-rgb.github.io/calendario
+ _HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261223T193000
+DTEND;TZID=Europe/Rome:20261223T200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Auguri in fila
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d23-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Auguri in fila
+DESCRIPTION:Si pubblica mercoledì 23 dicembre\, 19:30\nRuolo: Riprese\, Mo
+ ntaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Girare entro il 21: ogn
+ uno dice “auguri” a modo suo\n- L’ultimo in tuta da sci\n\nApp: http
+ s://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261221T190000
+DTEND;TZID=Europe/Rome:20261221T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Auguri in fila
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d24-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Auguri
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Storia di au
+ guri\, niente feed\n\nApp: https://gabrielquario03-rgb.github.io/calendari
+ o_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261224T100000
+DTEND;TZID=Europe/Rome:20261224T103000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Auguri
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d25-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Storie · Storie veloci
+DESCRIPTION:Ruolo: Community\nDove: Instagram\n\nCosa fare:\n- Un repost\n-
+  Una foto dal telefono\n\nApp: https://gabrielquario03-rgb.github.io/calen
+ dario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261225T183000
+DTEND;TZID=Europe/Rome:20261225T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Storie · Storie veloci
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d26u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata di fine anno\, giorno 1
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n- 
+ Regola 3 a 1\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT
+ /
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata di fine anno\, giorno 1
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d26u-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Sciata di fine anno\, giorno 1
+DESCRIPTION:Si pubblica sabato 26 dicembre\nRuolo: Riprese\, Community\n\nC
+ osa fare:\n- Storie dal vivo\n- Regola 3 a 1\n\nApp: https://gabrielquario
+ 03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261224T190000
+DTEND;TZID=Europe/Rome:20261224T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Sciata di fine anno\, giorno 1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d27u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata di fine anno\, giorno 2
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n\n
+ App: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata di fine anno\, giorno 2
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d27r-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Après del weekend
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Bal
+ li in scarponi\, inquadratura fissa sulle persone\n- Niente bottiglie al c
+ entro\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261227T210000
+DTEND;TZID=Europe/Rome:20261227T213000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Après del weekend
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d27r-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Après del weekend
+DESCRIPTION:Si pubblica domenica 27 dicembre\, 21:00\nRuolo: Montaggio\nDov
+ e: Instagram e TikTok\n\nCosa fare:\n- Balli in scarponi\, inquadratura fi
+ ssa sulle persone\n- Niente bottiglie al centro\n\nApp: https://gabrielqua
+ rio03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261225T190000
+DTEND;TZID=Europe/Rome:20261225T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Après del weekend
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d28u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata di fine anno\, giorno 3
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo: 
+ “mancano 3 giorni”\n\nApp: https://gabrielquario03-rgb.github.io/calen
+ dario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata di fine anno\, giorno 3
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d29u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata di fine anno\, giorno 4
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n\n
+ App: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata di fine anno\, giorno 4
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d29r-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Sotto la superficie: prepariamo Capodanno
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- All
+ estimento\, prove luci\, palloncini\n- Chiudi con “Ci vediamo il 31”\n
+ \nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261229T193000
+DTEND;TZID=Europe/Rome:20261229T200000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Sotto la superficie: prepariamo Capodanno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d29r-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Sotto la superficie: prepariamo Capodanno
+DESCRIPTION:Si pubblica martedì 29 dicembre\, 19:30\nRuolo: Montaggio\nDov
+ e: Instagram e TikTok\n\nCosa fare:\n- Allestimento\, prove luci\, pallonc
+ ini\n- Chiudi con “Ci vediamo il 31”\n\nApp: https://gabrielquario03-r
+ gb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261227T190000
+DTEND;TZID=Europe/Rome:20261227T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Sotto la superficie: prepariamo Capodanno
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d30u-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Sciata di fine anno\, giorno 5
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo\n\n
+ App: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Sciata di fine anno\, giorno 5
+TRIGGER:-PT4H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d30c-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Carosello · Capodanno: ultimi posti e info pratiche
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram\n\nCosa fare:\n- Orari e indi
+ rizzo\n- Cosa portare\, come arrivare\n\nApp: https://gabrielquario03-rgb.
+ github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261230T123000
+DTEND;TZID=Europe/Rome:20261230T130000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carosello · Capodanno: ultimi posti e info pratiche
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d30c-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Capodanno: ultimi posti e info pratiche
+DESCRIPTION:Si pubblica mercoledì 30 dicembre\, 12:30\nRuolo: Montaggio\nD
+ ove: Instagram\n\nCosa fare:\n- Orari e indirizzo\n- Cosa portare\, come a
+ rrivare\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261228T190000
+DTEND;TZID=Europe/Rome:20261228T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Capodanno: ultimi posti e info pratiche
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d31-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Uscita · Capodanno: il nostro evento
+DESCRIPTION:Ruolo: Riprese\, Community\n\nCosa fare:\n- Storie dal vivo: co
+ untdown e mezzanotte\n- Il drink della serata solo nelle storie\n- Gira 
+ “come andiamo” prima e “come torniamo” dopo\n\nApp: https://gabrie
+ lquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261231T220000
+DTEND;TZID=Europe/Rome:20261231T223000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Uscita · Capodanno: il nostro evento
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d31-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Capodanno: il nostro evento
+DESCRIPTION:Si pubblica giovedì 31 dicembre\, 22:00\nRuolo: Riprese\, Comm
+ unity\n\nCosa fare:\n- Storie dal vivo: countdown e mezzanotte\n- Il drink
+  della serata solo nelle storie\n- Gira “come andiamo” prima e “come
+  torniamo” dopo\n\nApp: https://gabrielquario03-rgb.github.io/calendario
+ _HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261229T190000
+DTEND;TZID=Europe/Rome:20261229T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Capodanno: il nostro evento
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:j01-pub@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Reel · Come andiamo vs come torniamo
+DESCRIPTION:Ruolo: Montaggio\nDove: Instagram e TikTok\n\nCosa fare:\n- Iro
+ nia sulla stanchezza: alba\, scarponi\, trucco sfatto\n- Mai sull’ubriac
+ hezza\n\nApp: https://gabrielquario03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20270101T200000
+DTEND;TZID=Europe/Rome:20270101T203000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reel · Come andiamo vs come torniamo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:j01-prep@hsat
+DTSTAMP:20261203T222153Z
+SUMMARY:Prepara · Come andiamo vs come torniamo
+DESCRIPTION:Si pubblica venerdì 1 gennaio\, 20:00\nRuolo: Montaggio\nDove:
+  Instagram e TikTok\n\nCosa fare:\n- Ironia sulla stanchezza: alba\, scarp
+ oni\, trucco sfatto\n- Mai sull’ubriachezza\n\nApp: https://gabrielquari
+ o03-rgb.github.io/calendario_HSAT/
+URL:https://gabrielquario03-rgb.github.io/calendario_HSAT/
+DTSTART;TZID=Europe/Rome:20261230T190000
+DTEND;TZID=Europe/Rome:20261230T193000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara · Come andiamo vs come torniamo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
