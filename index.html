@@ -22,7 +22,7 @@
    PICTURE: la lista dei compiti stessa, con orari grandi e appesi
    COLOUR and TYPE: ghiaccio e ardesia, un colore per formato; Inter Tight
    LAYOUT: colonna da telefono, barra in basso, cancello rosso/verde a tutto schermo */
-:root{color-scheme:light dark;--bg:light-dark(#F1F3F4,#151A21);--card:light-dark(#FFFFFF,#1E242D);--ink:light-dark(#151A21,#F1F3F4);--mut:light-dark(#5B6470,#9AA6B2);--line:light-dark(#C9CED4,#2F3742);--soft:light-dark(#E1E5E8,#2A313B);--pill:light-dark(#151A21,#2A313B);--red:#E01E1E;--green:#22C55E}
+:root{color-scheme:light;--bg:light-dark(#F1F3F4,#151A21);--card:light-dark(#FFFFFF,#1E242D);--ink:light-dark(#151A21,#F1F3F4);--mut:light-dark(#5B6470,#9AA6B2);--line:light-dark(#C9CED4,#2F3742);--soft:light-dark(#E1E5E8,#2A313B);--pill:light-dark(#151A21,#2A313B);--red:#E01E1E;--green:#22C55E}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Inter Tight',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -119,6 +119,73 @@ h1{margin:0;font-size:30px;font-weight:300;letter-spacing:-.02em;line-height:1.1
 .inst{position:absolute;right:20px;top:calc(18px + env(safe-area-inset-top));z-index:3;height:40px;padding:0 16px;border:1px solid #9AA6B2;background:transparent;color:#F1F3F4;font-size:13px;border-radius:20px}
 .ioshint{position:absolute;left:24px;right:24px;top:calc(30% + 86px);z-index:3;font-size:13px;color:#C9CED4;line-height:1.45}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* === stile v2 (Neve calda) === */
+/* v2: titoli in grassetto, pulsanti a pillola, schede arrotondate */
+h1{font-weight:700;letter-spacing:-.03em;font-size:32px}
+.panel h2{font-weight:700;letter-spacing:-.02em}
+.row .tt,.task .tt,.prep span[style*="font-size:20px"]{font-weight:600}
+.prep span[style*="font-size:20px"]{font-weight:700!important}
+.t{font-weight:700}
+.day{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.chip,.take,.btn,.cta,.alarm,.tabs button[aria-current=page]{border-radius:999px}
+.take{height:36px;padding:0 16px;font-weight:600;font-size:13px}
+.chip{font-weight:600}
+.cta{font-weight:600;height:54px}
+.btn{border-radius:999px;font-weight:600}
+.alarm{border-radius:18px;padding:14px 18px}
+.note,.prep,.opt{border-radius:18px}
+.opt{padding:14px 18px}
+.panel{border-radius:24px 24px 0 0}
+.tag{font-weight:600}
+/* elenchi raggruppati in riquadri arrotondati, come le Impostazioni di iPhone */
+:is(.row,.task){background:var(--card);padding:12px 16px;border-top:1px solid var(--line);margin:0}
+:is(.row,.task):not(:is(.row,.task) + *){border-top:0;border-radius:16px 16px 0 0}
+:is(.row,.task):not(:has(+ :is(.row,.task))){border-radius:0 0 16px 16px}
+:is(.row,.task):not(:is(.row,.task) + *):not(:has(+ :is(.row,.task))){border-radius:16px}
+.day{border-top:0!important;padding:22px 4px 8px;align-items:center}
+.note,.prep,.opt,.alarm{border-radius:16px}
+.note,.prep{border:0}
+.opt{border:0}
+.list{background:var(--card);border-radius:16px;padding:0 16px;margin-top:12px}
+.list .ck:first-child{border-top:0}
+.legend{padding:14px 4px 0}
+.note .btn:not(.dark){background:var(--bg);border-color:transparent}
+.links{gap:10px}
+:root{--bg:#F7F5F0;--card:#FFFFFF;--ink:#1A1D21;--mut:#6B6A66;--line:#E3DFD6;--soft:#ECE8DF;--pill:#1A1D21}:is(.row,.task),:is(.row,.task):not(:is(.row,.task) + *),:is(.row,.task):not(:has(+ :is(.row,.task))){border-radius:18px!important;border-top:0!important;margin-top:8px!important}:is(.row,.task):has(.pill[style*='4FC8FF']){background:color-mix(in srgb,#4FC8FF 38%,var(--card));--line:rgba(21,26,33,.18)}:is(.row,.task):has(.pill[style*='FF7AC6']){background:color-mix(in srgb,#FF7AC6 38%,var(--card));--line:rgba(21,26,33,.18)}:is(.row,.task):has(.pill[style*='7CF3D6']){background:color-mix(in srgb,#7CF3D6 38%,var(--card));--line:rgba(21,26,33,.18)}:is(.row,.task) .take:not(.on){background:transparent}
+/* ordine: una scala di spazi 4/8/12/16/24, meno linee, meno bordi */
+.top{padding:18px 20px 4px}
+h1{margin:6px 0 14px}
+.sub{margin:-6px 0 14px;line-height:1.45}
+.main{padding:4px 20px 120px}
+:is(.row,.task){padding:14px 16px;gap:12px;align-items:center}
+:is(.row,.task) .tt{font-size:16px;line-height:1.25;letter-spacing:-.01em}
+.meta{margin-top:8px;gap:6px}
+.meta>span:not(.pill):not(.plat):not(.tag){color:var(--mut)}
+.plat{border:0;background:rgba(21,26,33,.07);border-radius:999px;padding:3px 8px;font-weight:600}
+.tag{border-radius:999px;background:rgba(21,26,33,.07)}
+.slot,.who2{font-size:12px}
+.task .tx>div:last-child{margin-top:6px!important}
+.take{border:0;background:var(--card);box-shadow:0 1px 2px rgba(21,26,33,.08),0 0 0 1px rgba(21,26,33,.06)}
+:is(.row,.task) .take:not(.on){background:rgba(255,255,255,.85)}
+.take.on{box-shadow:none}
+.day{padding:26px 4px 6px;color:var(--mut);font-weight:600;letter-spacing:.12em}
+.day .chip{height:30px;font-size:12px;letter-spacing:0;text-transform:none;border:0;box-shadow:0 0 0 1px rgba(21,26,33,.08)}
+.note{display:block;padding:16px 18px;line-height:1.5;box-shadow:0 1px 2px rgba(21,26,33,.05)}
+.note .chip{margin-top:10px;display:inline-flex;align-items:center;border:0;background:var(--ink);color:var(--bg)}
+.alarm{padding:16px 18px;box-shadow:0 6px 18px rgba(224,30,30,.25)}
+.alarm b{font-size:11px}
+.prep{padding:16px 18px;box-shadow:0 1px 2px rgba(21,26,33,.05)}
+.legend{gap:14px;padding:18px 4px 0}
+.chip{border:0;box-shadow:0 0 0 1px rgba(21,26,33,.08)}
+.tabs{background:rgba(255,255,255,.86);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:0;box-shadow:0 -1px 0 rgba(21,26,33,.06)}
+.panel{background:var(--bg)}
+.list{box-shadow:0 1px 2px rgba(21,26,33,.05)}
+.opt{box-shadow:0 1px 2px rgba(21,26,33,.05)}
+.t{font-size:18px;letter-spacing:-.02em}
+.row{align-items:flex-start}
+.row .t{padding-top:1px}
+.note .chip{display:flex;width:max-content;margin-top:12px}
+
 </style>
 </head>
 <body>
