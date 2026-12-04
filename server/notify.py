@@ -22,10 +22,10 @@ def deadline(t):
 
 def due(tasks, now):
     """Compiti da avvisare adesso."""
-    out = []
+    out = []  # dopo la scadenza niente più avvisi: il compito finisce in "Compiti in ritardo"
     for t in tasks:
         dl = deadline(t)
-        if dl and t.get('status') != 'done' and not t.get('notified15') and dl - BEFORE <= now < dl  # scaduto: niente più avvisi, finisce in "Compiti in ritardo":
+        if dl and t.get('status') != 'done' and not t.get('notified15') and dl - BEFORE <= now < dl:
             out.append(t)
     return out
 
