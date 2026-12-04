@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 ROME = ZoneInfo('Europe/Rome')
 BASE = 'https://gabrielquario03-rgb.github.io/calendario_HSAT/'
-ADMIN = 'heets.alcoltime@gmail.com'
+ADMIN = 'gabrielquario03@gmail.com'
 BEFORE = timedelta(minutes=15)
 
 

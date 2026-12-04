@@ -8,7 +8,7 @@ service cloud.firestore {
       return request.auth != null && request.auth.token.email_verified == true;
     }
     function myEmail() { return request.auth.token.email.lower(); }
-    function isAdmin() { return signedIn() && myEmail() == 'heets.alcoltime@gmail.com'; } // ADMIN
+    function isAdmin() { return signedIn() && myEmail() == 'gabrielquario03@gmail.com'; } // ADMIN
     function isMember() {
       return signedIn() && (isAdmin() || exists(/databases/$(database)/documents/members/$(myEmail())));
     }

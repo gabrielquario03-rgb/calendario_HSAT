@@ -247,7 +247,7 @@ const mine = i => i.roles.some(r => S.roles.has(r));
 const stateOf = id => (dbRef ? shared[id] : localDone[id]) || {};
 const isDone = id => !!stateOf(id).done;
 const FB = null;
-const ADMIN = "";
+const ADMIN = "gabrielquario03@gmail.com";
 let fb = null, me2 = null, fbState = FB ? 'loading' : 'off';
 const uid = () => (me2 && me2.uid) || 'local';
 const claimed = i => (i.claimedBy || []);
